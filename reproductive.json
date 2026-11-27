@@ -1,0 +1,552 @@
+{
+ "course": "Reproductive",
+ "whole": {
+  "file": "reproductive.apkg",
+  "cards": 1842,
+  "mb": 39.5
+ },
+ "weeks": [
+  {
+   "file": "reproductive/week-1.apkg",
+   "cards": 469,
+   "mb": 14.9,
+   "week": 1,
+   "sessions": [
+    {
+     "file": "reproductive/week-1-session-1.apkg",
+     "cards": 155,
+     "mb": 8.0,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-01.apkg",
+       "cards": 38,
+       "mb": 2.3,
+       "title": "Anatomy and Histology of the Female Reproductive System"
+      },
+      {
+       "file": "reproductive/lecture-02.apkg",
+       "cards": 50,
+       "mb": 3.0,
+       "title": "Anatomy and Histology of the Male Reproductive System"
+      },
+      {
+       "file": "reproductive/lecture-03.apkg",
+       "cards": 34,
+       "mb": 1.8,
+       "title": "Structure and Function of the Breast"
+      },
+      {
+       "file": "reproductive/lecture-04.apkg",
+       "cards": 33,
+       "mb": 1.1,
+       "title": "Structure and Function of the Testis"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-1-session-2.apkg",
+     "cards": 118,
+     "mb": 2.2,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-05.apkg",
+       "cards": 15,
+       "mb": 0.1,
+       "title": "Inclusive Language and Health Equity"
+      },
+      {
+       "file": "reproductive/lecture-06.apkg",
+       "cards": 35,
+       "mb": 1.2,
+       "title": "Sex Determination and Reproductive Systems Development"
+      },
+      {
+       "file": "reproductive/lecture-07.apkg",
+       "cards": 39,
+       "mb": 0.8,
+       "title": "Congenital Disorders of the Reproductive Systems"
+      },
+      {
+       "file": "reproductive/lecture-08.apkg",
+       "cards": 29,
+       "mb": 0.3,
+       "title": "Errors in Morphogenesis"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-1-session-3.apkg",
+     "cards": 196,
+     "mb": 4.9,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-09.apkg",
+       "cards": 35,
+       "mb": 1.8,
+       "title": "Fertilization"
+      },
+      {
+       "file": "reproductive/lecture-10.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Estrogen and Progesterone"
+      },
+      {
+       "file": "reproductive/lecture-11.apkg",
+       "cards": 36,
+       "mb": 1.1,
+       "title": "Androgens"
+      },
+      {
+       "file": "reproductive/lecture-12.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Ovulation and the Menstrual Cycle"
+      },
+      {
+       "file": "reproductive/lecture-13.apkg",
+       "cards": 30,
+       "mb": 0.7,
+       "title": "Amenorrhea and Dysmenorrhea"
+      },
+      {
+       "file": "reproductive/lecture-14.apkg",
+       "cards": 35,
+       "mb": 1.2,
+       "title": "Puberty and Hormonal Regulation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reproductive/week-2.apkg",
+   "cards": 430,
+   "mb": 8.1,
+   "week": 2,
+   "sessions": [
+    {
+     "file": "reproductive/week-2-session-1.apkg",
+     "cards": 141,
+     "mb": 1.7,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-15.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Contraception"
+      },
+      {
+       "file": "reproductive/lecture-16.apkg",
+       "cards": 28,
+       "mb": 0.4,
+       "title": "Family Planning, Preconception Care and Infertility"
+      },
+      {
+       "file": "reproductive/lecture-17.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Sexual Health and Complications"
+      },
+      {
+       "file": "reproductive/lecture-18.apkg",
+       "cards": 25,
+       "mb": 0.2,
+       "title": "Menopause and Andropause"
+      },
+      {
+       "file": "reproductive/lecture-19.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Disorders of Sex Hormones"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-2-session-2.apkg",
+     "cards": 146,
+     "mb": 4.5,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-20.apkg",
+       "cards": 29,
+       "mb": 0.6,
+       "title": "Benign Endometrial Disorders"
+      },
+      {
+       "file": "reproductive/lecture-21.apkg",
+       "cards": 30,
+       "mb": 1.1,
+       "title": "Uterine Tumors"
+      },
+      {
+       "file": "reproductive/lecture-22.apkg",
+       "cards": 29,
+       "mb": 0.6,
+       "title": "Ovarian Cysts"
+      },
+      {
+       "file": "reproductive/lecture-23.apkg",
+       "cards": 29,
+       "mb": 1.5,
+       "title": "Ovarian Tumors (Part 1 of 2)"
+      },
+      {
+       "file": "reproductive/lecture-24.apkg",
+       "cards": 29,
+       "mb": 1.1,
+       "title": "Ovarian Tumors (Part 2 of 2)"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-2-session-3.apkg",
+     "cards": 143,
+     "mb": 2.3,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-25.apkg",
+       "cards": 29,
+       "mb": 0.3,
+       "title": "Disorders of the Penis"
+      },
+      {
+       "file": "reproductive/lecture-26.apkg",
+       "cards": 29,
+       "mb": 0.5,
+       "title": "Benign Testicular Disorders"
+      },
+      {
+       "file": "reproductive/lecture-27.apkg",
+       "cards": 29,
+       "mb": 0.6,
+       "title": "Testicular Tumors"
+      },
+      {
+       "file": "reproductive/lecture-28.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Benign Prostate Disorders"
+      },
+      {
+       "file": "reproductive/lecture-29.apkg",
+       "cards": 28,
+       "mb": 0.9,
+       "title": "Prostate Cancer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reproductive/week-3.apkg",
+   "cards": 267,
+   "mb": 5.1,
+   "week": 3,
+   "sessions": [
+    {
+     "file": "reproductive/week-3-session-1.apkg",
+     "cards": 112,
+     "mb": 1.0,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-30.apkg",
+       "cards": 28,
+       "mb": 0.3,
+       "title": "Vulvovaginitis"
+      },
+      {
+       "file": "reproductive/lecture-31.apkg",
+       "cards": 30,
+       "mb": 0.5,
+       "title": "Urethritis, Cervicitis, and Pelvic Inflammatory Disease"
+      },
+      {
+       "file": "reproductive/lecture-32.apkg",
+       "cards": 26,
+       "mb": 0.2,
+       "title": "Orchitis and Epididymitis"
+      },
+      {
+       "file": "reproductive/lecture-33.apkg",
+       "cards": 28,
+       "mb": 0.4,
+       "title": "Neisseria gonorrhoeae and Chlamydia trachomatis"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-3-session-2.apkg",
+     "cards": 155,
+     "mb": 4.1,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-34.apkg",
+       "cards": 29,
+       "mb": 0.4,
+       "title": "Reproductive: HIV"
+      },
+      {
+       "file": "reproductive/lecture-35.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Herpes Simplex and Genital Warts"
+      },
+      {
+       "file": "reproductive/lecture-36.apkg",
+       "cards": 32,
+       "mb": 0.9,
+       "title": "Syphilis and Other Ulcerative STIs"
+      },
+      {
+       "file": "reproductive/lecture-37.apkg",
+       "cards": 35,
+       "mb": 1.6,
+       "title": "Cervical Cancer"
+      },
+      {
+       "file": "reproductive/lecture-38.apkg",
+       "cards": 31,
+       "mb": 0.9,
+       "title": "Vulvar Pathologies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reproductive/week-4.apkg",
+   "cards": 316,
+   "mb": 5.2,
+   "week": 4,
+   "sessions": [
+    {
+     "file": "reproductive/week-4-session-1.apkg",
+     "cards": 131,
+     "mb": 2.9,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-39.apkg",
+       "cards": 37,
+       "mb": 1.5,
+       "title": "Placenta"
+      },
+      {
+       "file": "reproductive/lecture-40.apkg",
+       "cards": 30,
+       "mb": 0.1,
+       "title": "Uncomplicated Pregnancy"
+      },
+      {
+       "file": "reproductive/lecture-41.apkg",
+       "cards": 36,
+       "mb": 1.3,
+       "title": "Pregnancy Complications"
+      },
+      {
+       "file": "reproductive/lecture-42.apkg",
+       "cards": 28,
+       "mb": 0.1,
+       "title": "Abortion Care: Safety, Management, and Outcomes"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-4-session-2.apkg",
+     "cards": 110,
+     "mb": 2.1,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-43.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Pregnancy Effects on Other Organ Systems"
+      },
+      {
+       "file": "reproductive/lecture-44.apkg",
+       "cards": 23,
+       "mb": 0.2,
+       "title": "Gestational Diabetes"
+      },
+      {
+       "file": "reproductive/lecture-45.apkg",
+       "cards": 29,
+       "mb": 0.8,
+       "title": "Hypertension in Pregnancy"
+      },
+      {
+       "file": "reproductive/lecture-46.apkg",
+       "cards": 28,
+       "mb": 1.0,
+       "title": "Gestational Trophoblastic Diseases"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-4-session-3.apkg",
+     "cards": 75,
+     "mb": 0.3,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-47.apkg",
+       "cards": 22,
+       "mb": 0.1,
+       "title": "Social Determinants of Sexual and Reproductive Health"
+      },
+      {
+       "file": "reproductive/lecture-48.apkg",
+       "cards": 26,
+       "mb": 0.1,
+       "title": "Gender-Based Violence, Trauma Informed Care, & Ethical Principles of Medical Care"
+      },
+      {
+       "file": "reproductive/lecture-49.apkg",
+       "cards": 27,
+       "mb": 0.1,
+       "title": "Sexual and Reproductive Health and Rights"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reproductive/week-5.apkg",
+   "cards": 243,
+   "mb": 4.0,
+   "week": 5,
+   "sessions": [
+    {
+     "file": "reproductive/week-5-session-1.apkg",
+     "cards": 89,
+     "mb": 1.5,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-50.apkg",
+       "cards": 31,
+       "mb": 0.3,
+       "title": "Uncomplicated Labor, Delivery, and Postpartum Care"
+      },
+      {
+       "file": "reproductive/lecture-51.apkg",
+       "cards": 31,
+       "mb": 0.7,
+       "title": "Complications of Labor, Delivery, and Postpartum"
+      },
+      {
+       "file": "reproductive/lecture-52.apkg",
+       "cards": 27,
+       "mb": 0.6,
+       "title": "Birth Outcomes: Maternal and Infant Health"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-5-session-2.apkg",
+     "cards": 63,
+     "mb": 1.8,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-53.apkg",
+       "cards": 29,
+       "mb": 0.5,
+       "title": "TORCH Infections"
+      },
+      {
+       "file": "reproductive/lecture-54.apkg",
+       "cards": 34,
+       "mb": 1.4,
+       "title": "Fetal and Postnatal Circulation"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-5-session-3.apkg",
+     "cards": 91,
+     "mb": 0.9,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-55.apkg",
+       "cards": 28,
+       "mb": 0.3,
+       "title": "Postnatal Care: Part 1 of 2"
+      },
+      {
+       "file": "reproductive/lecture-56.apkg",
+       "cards": 34,
+       "mb": 0.7,
+       "title": "Postnatal Care: Part 2 of 2"
+      },
+      {
+       "file": "reproductive/lecture-57.apkg",
+       "cards": 29,
+       "mb": 0.1,
+       "title": "Neonatal Assessment and Pediatric Milestones"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reproductive/week-6.apkg",
+   "cards": 117,
+   "mb": 3.2,
+   "week": 6,
+   "sessions": [
+    {
+     "file": "reproductive/week-6-session-1.apkg",
+     "cards": 96,
+     "mb": 3.1,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-58.apkg",
+       "cards": 31,
+       "mb": 1.6,
+       "title": "Benign Breast Disorders"
+      },
+      {
+       "file": "reproductive/lecture-59.apkg",
+       "cards": 37,
+       "mb": 1.1,
+       "title": "Breast Cancer: Classification and Pathogenesis"
+      },
+      {
+       "file": "reproductive/lecture-60.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Breast Cancer: Presentation and Management"
+      }
+     ]
+    },
+    {
+     "file": "reproductive/week-6-session-2.apkg",
+     "cards": 21,
+     "mb": 0.2,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "reproductive/lecture-61.apkg",
+       "cards": 21,
+       "mb": 0.2,
+       "title": "Breast Cancer Screening: Early Detection to Diagnosis"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
