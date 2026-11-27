@@ -6,6 +6,7 @@ export interface SiteConfig {
   repo: string;
   family: 'qbank' | 'picqbank' | 'picdnd' | 'anatomy';
   course: string;
+  courseKey: string;
   type: string;
   title: string;
   accent: string;
@@ -19,6 +20,7 @@ export const SITE: SiteConfig = {
   "repo": "repro-qbank",
   "family": "qbank",
   "course": "Reproductive",
+  "courseKey": "repro",
   "type": "QBank",
   "title": "Reproductive QBank",
   "accent": "#ec4899",
