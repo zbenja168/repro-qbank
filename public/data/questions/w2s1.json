@@ -2880,6 +2880,100 @@
       "topicName": "Disorders of Sex Hormones",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "repropic-19-01",
+      "topicId": "disorders-of-sex-hormones",
+      "topicName": "Disorders of Sex Hormones",
+      "stem": "A 24-year-old woman has irregular menses. A transvaginal ultrasound of one ovary is shown. Which hormonal pattern is most characteristic of her condition?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "High FSH, low estradiol"
+        },
+        {
+          "label": "B",
+          "text": "High LH:FSH ratio"
+        },
+        {
+          "label": "C",
+          "text": "High prolactin, low LH"
+        },
+        {
+          "label": "D",
+          "text": "Low LH, low FSH, low estradiol"
+        },
+        {
+          "label": "E",
+          "text": "Low TSH, high free T4"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The ultrasound shows many small peripheral follicles in a 'string of pearls' pattern: polycystic ovarian morphology (PCOS, renamed PMOS in the lecture). Increased GnRH pulse frequency favours LH over FSH, LH stimulates theca-cell androgen production, and follicles arrest, so a high LH:FSH ratio with hyperandrogenism is typical.",
+        "whyCorrect": "Multiple small peripheral follicles are the ultrasound criterion for polycystic ovaries, driven by LH excess and hyperandrogenism.",
+        "whyWrongByChoice": {
+          "A": "High FSH with low estradiol indicates primary ovarian insufficiency, with few or no follicles.",
+          "C": "Hyperprolactinemia suppresses GnRH but does not produce this ovarian morphology.",
+          "D": "Low gonadotropins and estradiol suggest hypothalamic amenorrhea, without many follicles.",
+          "E": "Hyperthyroidism can disturb menses but does not produce polycystic ovaries."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-19-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_19.json"
+    },
+    {
+      "id": "repropic-19-02",
+      "topicId": "disorders-of-sex-hormones",
+      "topicName": "Disorders of Sex Hormones",
+      "stem": "The left panel shows the chest of a 30-year-old man; the change developed over a year. Which mechanism underlies this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cortisol excess redistributing fat"
+        },
+        {
+          "label": "B",
+          "text": "Estrogen action exceeding androgen action"
+        },
+        {
+          "label": "C",
+          "text": "Growth hormone excess stimulating adipose"
+        },
+        {
+          "label": "D",
+          "text": "Prolactin excess driving ductal growth"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid hormone deficiency causing myxedema"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The image shows bilateral male breast enlargement (gynecomastia). It results from more estrogen than androgen acting on breast tissue, for example from aromatization in obesity, Klinefelter syndrome (47,XXY), testosterone- or hCG-producing tumors, or exogenous steroids.",
+        "whyCorrect": "Gynecomastia reflects relatively more estrogen than androgen acting on male breast ducts and stroma.",
+        "whyWrongByChoice": {
+          "A": "Cortisol excess gives central obesity and a dorsal fat pad, not glandular breast growth.",
+          "C": "Growth hormone excess causes acromegaly, not gynecomastia as a primary mechanism.",
+          "D": "Prolactin mainly causes galactorrhea; gynecomastia reflects the estrogen-androgen balance.",
+          "E": "Hypothyroidism does not produce this breast enlargement."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-19-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_19.json"
     }
   ]
 }

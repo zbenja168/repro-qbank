@@ -577,6 +577,194 @@
       "hy": true
     },
     {
+      "id": "repropic-58-01",
+      "topicId": "benign-breast-disorders",
+      "topicName": "Benign Breast Disorders",
+      "stem": "A 23-year-old woman has a breast mass excised. A section of the mass is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fibroadenoma"
+        },
+        {
+          "label": "B",
+          "text": "Fibrocystic change"
+        },
+        {
+          "label": "C",
+          "text": "Intraductal papilloma"
+        },
+        {
+          "label": "D",
+          "text": "Invasive ductal carcinoma"
+        },
+        {
+          "label": "E",
+          "text": "Phyllodes tumor"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A circumscribed proliferation of loose intralobular stroma surrounds and compresses the ducts into slit-like, branching spaces. This is a fibroadenoma, the most common benign breast tumor in young women.",
+        "whyCorrect": "Fibroadenomas arise from intralobular stroma. They form well-circumscribed, mobile, rubbery masses, and their stroma compresses the ducts into the slit-like channels shown.",
+        "whyWrongByChoice": {
+          "B": "Fibrocystic change shows cystically dilated ducts with apocrine metaplasia and stromal fibrosis, not a circumscribed stromal tumor.",
+          "C": "A papilloma is an intraductal growth of fibrovascular cores lined by epithelium and myoepithelium.",
+          "D": "IDC shows irregular nests and cords of malignant cells infiltrating a desmoplastic stroma.",
+          "E": "Phyllodes tumors have overgrown, hypercellular stroma that pushes into the ducts as leaf-like projections, in older women."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-58-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_58.json"
+    },
+    {
+      "id": "repropic-58-02",
+      "topicId": "benign-breast-disorders",
+      "topicName": "Benign Breast Disorders",
+      "stem": "A 46-year-old woman has a breast mass that has grown quickly over 3 months. The excised mass is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fibroadenoma"
+        },
+        {
+          "label": "B",
+          "text": "Fibrocystic change"
+        },
+        {
+          "label": "C",
+          "text": "Intraductal papilloma"
+        },
+        {
+          "label": "D",
+          "text": "Invasive ductal carcinoma"
+        },
+        {
+          "label": "E",
+          "text": "Phyllodes tumor"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Broad, cellular stromal fronds push into cleft-like spaces lined by epithelium, giving a leaf-like architecture. This is a phyllodes tumor, which is larger, grows faster and occurs later (age 40–50) than a fibroadenoma.",
+        "whyCorrect": "Compared with a fibroadenoma, a phyllodes tumor has more stromal cellularity and overgrowth, which creates the typical leaf-like pattern. It needs wide surgical excision.",
+        "whyWrongByChoice": {
+          "A": "Fibroadenomas occur in younger women and have bland, less cellular stroma that does not form large leaf-like fronds.",
+          "B": "Fibrocystic change shows cysts, apocrine metaplasia and fibrosis, without stromal overgrowth.",
+          "C": "A papilloma has slender fibrovascular cores covered by epithelium, not broad blocks of cellular stroma.",
+          "D": "IDC is an epithelial malignancy with infiltrating nests in desmoplastic stroma, not a stromal tumor with leaf-like architecture."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-58-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_58.json"
+    },
+    {
+      "id": "repropic-58-03",
+      "topicId": "benign-breast-disorders",
+      "topicName": "Benign Breast Disorders",
+      "stem": "A small subareolar lesion is excised from a 42-year-old woman. The histology is shown. Which symptom most likely led to her evaluation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral milky nipple discharge"
+        },
+        {
+          "label": "B",
+          "text": "Cyclic bilateral breast pain"
+        },
+        {
+          "label": "C",
+          "text": "Diffuse orange-peel skin over the breast"
+        },
+        {
+          "label": "D",
+          "text": "Rapidly enlarging painless mass"
+        },
+        {
+          "label": "E",
+          "text": "Unilateral bloody nipple discharge"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Inside a dilated duct, a branching papillary growth with fibrovascular cores fills the lumen. This is an intraductal papilloma, the classic cause of unilateral bloody nipple discharge.",
+        "whyCorrect": "The lecture notes that intraductal papillomas are small benign tumors in the large subareolar ducts that typically present with unilateral bloody nipple discharge.",
+        "whyWrongByChoice": {
+          "A": "Bilateral galactorrhea points to hyperprolactinemia, not an intraductal lesion.",
+          "B": "Cyclic bilateral pain and nodularity are typical of fibrocystic change.",
+          "C": "Peau d'orange reflects dermal lymphatic invasion by inflammatory carcinoma.",
+          "D": "Rapid growth of a large mass suggests a phyllodes tumor, not a small intraductal lesion."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-58-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_58.json"
+    },
+    {
+      "id": "repropic-58-04",
+      "topicId": "benign-breast-disorders",
+      "topicName": "Benign Breast Disorders",
+      "stem": "A 58-year-old man with heart failure is shown. His medications were changed 6 months ago. Which drug is most likely responsible for this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Furosemide"
+        },
+        {
+          "label": "B",
+          "text": "Hydrochlorothiazide"
+        },
+        {
+          "label": "C",
+          "text": "Lisinopril"
+        },
+        {
+          "label": "D",
+          "text": "Metoprolol"
+        },
+        {
+          "label": "E",
+          "text": "Spironolactone"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The man's breast is enlarged, with a rounded subareolar contour. This is gynecomastia. Spironolactone, an aldosterone antagonist with antiandrogen effects, is a classic drug cause.",
+        "whyCorrect": "The lecture lists spironolactone and cimetidine among the medications that cause gynecomastia by shifting the estrogen–androgen balance.",
+        "whyWrongByChoice": {
+          "A": "Loop diuretics cause hypokalemia and ototoxicity but are not a classic cause of breast enlargement.",
+          "B": "Thiazides cause hyponatremia, hyperglycemia and hyperuricemia, not breast enlargement.",
+          "C": "ACE inhibitors cause cough, angioedema and hyperkalemia, not breast tissue growth.",
+          "D": "Beta-blockers cause bradycardia and fatigue, not breast enlargement."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-58-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_58.json"
+    },
+    {
       "id": "rp59-001",
       "stem": "A 34-year-old woman was found to carry a germline BRCA1 mutation after her sister's diagnosis. Six years later she develops a breast mass, and core biopsy shows invasive carcinoma. Which receptor profile is most likely on immunohistochemistry of her tumor?",
       "choices": [
@@ -1151,6 +1339,100 @@
       "tier": "core"
     },
     {
+      "id": "repropic-59-01",
+      "topicId": "breast-cancer-classification-and-pathogenesis",
+      "topicName": "Breast Cancer: Classification and Pathogenesis",
+      "stem": "A breast biopsy from a 61-year-old woman with a firm, ill-defined mass is shown. Loss of which molecule best explains the growth pattern of these tumor cells?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "BRCA1"
+        },
+        {
+          "label": "B",
+          "text": "E-cadherin"
+        },
+        {
+          "label": "C",
+          "text": "Estrogen receptor"
+        },
+        {
+          "label": "D",
+          "text": "HER2"
+        },
+        {
+          "label": "E",
+          "text": "p53"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Small, uniform, discohesive tumor cells infiltrate in single-file rows between collagen bundles. This is invasive lobular carcinoma, whose lack of cohesion reflects loss of E-cadherin.",
+        "whyCorrect": "The lecture explains that invasive lobular carcinoma cells are not cohesive because they lose E-cadherin. So instead of forming tubules or clumps, they line up in single files.",
+        "whyWrongByChoice": {
+          "A": "BRCA1 loss predisposes to triple-negative, often medullary-like ductal carcinomas, not single-file infiltration.",
+          "C": "These tumors are usually ER-positive. ER status does not determine cell cohesion.",
+          "D": "HER2 is amplified, not lost, in a subset of ductal carcinomas, and it has no role in cell cohesion.",
+          "E": "p53 loss drives genomic instability in many cancers but does not specifically cause discohesive single-file growth."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-59-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_59.json"
+    },
+    {
+      "id": "repropic-59-02",
+      "topicId": "breast-cancer-classification-and-pathogenesis",
+      "topicName": "Breast Cancer: Classification and Pathogenesis",
+      "stem": "A lesion found on screening mammography is excised from a 55-year-old woman. A section is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ductal carcinoma in situ"
+        },
+        {
+          "label": "B",
+          "text": "Fibroadenoma"
+        },
+        {
+          "label": "C",
+          "text": "Intraductal papilloma"
+        },
+        {
+          "label": "D",
+          "text": "Invasive lobular carcinoma"
+        },
+        {
+          "label": "E",
+          "text": "Lobular carcinoma in situ"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Ducts are filled and expanded by atypical cells with central necrosis, while the duct outlines are kept. This is ductal carcinoma in situ, most often detected as microcalcifications on mammography.",
+        "whyCorrect": "DCIS is a clonal epithelial proliferation confined to the ducts by the basement membrane. It is most commonly found on screening mammography as microcalcifications.",
+        "whyWrongByChoice": {
+          "B": "Fibroadenoma is a stromal proliferation that compresses ducts into slits, without necrotic duct centers.",
+          "C": "A papilloma shows fibrovascular cores in a duct, not solid sheets of atypical cells with central necrosis.",
+          "D": "ILC infiltrates the stroma as single-file discohesive cells, not as expanded ducts with necrosis.",
+          "E": "LCIS expands lobular acini with small, uniform, discohesive cells and rarely calcifies; it lacks this central necrosis."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-59-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_59.json"
+    },
+    {
       "id": "rp60-001",
       "stem": "A second-year medical student shadowing in a breast clinic asks how most cases of breast cancer first come to clinical attention in the United States. Which of the following is the most common initial presentation?",
       "choices": [
@@ -1718,6 +2000,100 @@
       "topicId": "breast-cancer-presentation-and-management",
       "topicName": "Breast Cancer: Presentation and Management",
       "tier": "core"
+    },
+    {
+      "id": "repropic-60-01",
+      "topicId": "breast-cancer-presentation-and-management",
+      "topicName": "Breast Cancer: Presentation and Management",
+      "stem": "A 49-year-old woman has had a swollen, warm, tender right breast for 3 weeks that did not respond to antibiotics. The breast is shown. What is the mechanism of these skin changes?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bacterial infection of milk ducts"
+        },
+        {
+          "label": "B",
+          "text": "Fat necrosis after breast trauma"
+        },
+        {
+          "label": "C",
+          "text": "Periductal inflammation"
+        },
+        {
+          "label": "D",
+          "text": "Tumor emboli in dermal lymphatics"
+        },
+        {
+          "label": "E",
+          "text": "Tumor traction on Cooper ligaments"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The enlarged right breast has diffuse edema with prominent, pitted hair follicles: peau d'orange. With redness that does not respond to antibiotics, this is inflammatory breast cancer. Tumor emboli block the dermal lymphatics and cause the skin edema.",
+        "whyCorrect": "The hallmark of inflammatory breast cancer is dermal lymphatic invasion. The blocked lymphatics cause skin swelling and dimpling around the hair follicles, which resembles an orange peel.",
+        "whyWrongByChoice": {
+          "A": "Lactational mastitis occurs in breastfeeding women and responds to antibiotics. It does not cause diffuse pitted skin.",
+          "B": "Fat necrosis forms a firm, often calcified mass after trauma or surgery, not diffuse pitted swelling.",
+          "C": "Duct ectasia or periductal mastitis causes subareolar inflammation and nipple discharge, not diffuse orange-peel skin.",
+          "E": "Traction on suspensory ligaments causes focal skin dimpling or retraction over a mass, not diffuse edema with pitted pores."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-60-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_60.json"
+    },
+    {
+      "id": "repropic-60-02",
+      "topicId": "breast-cancer-presentation-and-management",
+      "topicName": "Breast Cancer: Presentation and Management",
+      "stem": "A 60-year-old woman has had the nipple lesion shown for 4 months. It has not improved with topical corticosteroids. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atopic dermatitis of the nipple"
+        },
+        {
+          "label": "B",
+          "text": "Duct ectasia"
+        },
+        {
+          "label": "C",
+          "text": "Intraductal papilloma"
+        },
+        {
+          "label": "D",
+          "text": "Paget disease of the breast"
+        },
+        {
+          "label": "E",
+          "text": "Periductal mastitis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The nipple is crusted, eroded and red, a unilateral eczema-like lesion that has persisted despite steroids. This is Paget disease of the breast, caused by intraepidermal adenocarcinoma (Paget) cells.",
+        "whyCorrect": "Paget disease of the breast is a persistent scaling, eczematous or ulcerated lesion of the nipple-areolar complex. In 80–90% of cases it signals an underlying in situ or invasive breast carcinoma, so it needs biopsy and imaging.",
+        "whyWrongByChoice": {
+          "A": "Eczema is usually bilateral, itchy and steroid-responsive, and it typically spares the nipple itself.",
+          "B": "Duct ectasia causes thick nipple discharge, subareolar induration and nipple retraction, not an eroded scaly nipple.",
+          "C": "A papilloma presents with bloody nipple discharge from a normal-appearing nipple.",
+          "E": "Periductal mastitis (often in smokers) gives a painful subareolar mass or abscess, not a persistent eroded nipple surface."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-60-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_60.json"
     }
   ]
 }

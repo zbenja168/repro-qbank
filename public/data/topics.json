@@ -8,11 +8,11 @@
           "id": "anatomy-histology-female-reproductive-system",
           "name": "Anatomy and Histology of the Female Reproductive System",
           "sourceFile": "Repro Brick 1",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 10
         },
         {
           "id": "anatomy-and-histology-of-the-male-reproductive-system",
@@ -77,21 +77,21 @@
           "id": "congenital-disorders-of-the-reproductive-systems",
           "name": "Congenital Disorders of the Reproductive Systems",
           "sourceFile": "Repro Brick 7",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 9
         },
         {
           "id": "errors-in-morphogenesis",
           "name": "Errors in Morphogenesis",
           "sourceFile": "Repro Brick 8",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 12
         }
       ],
       "week": 1,
@@ -215,11 +215,11 @@
           "id": "disorders-of-sex-hormones",
           "name": "Disorders of Sex Hormones",
           "sourceFile": "Repro Brick 19",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 11
         }
       ],
       "week": 2,
@@ -244,41 +244,41 @@
           "id": "uterine-tumors",
           "name": "Uterine Tumors",
           "sourceFile": "Repro Brick 21",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 10
         },
         {
           "id": "ovarian-cysts",
           "name": "Ovarian Cysts",
           "sourceFile": "Repro Brick 22",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 9
         },
         {
           "id": "ovarian-tumors-part-1-of-2",
           "name": "Ovarian Tumors (Part 1 of 2)",
           "sourceFile": "Repro Brick 23",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 39,
+          "hyCount": 15,
+          "hyCoreCount": 12
         },
         {
           "id": "ovarian-tumors-part-2-of-2",
           "name": "Ovarian Tumors (Part 2 of 2)",
           "sourceFile": "Repro Brick 24",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 39,
+          "hyCount": 15,
+          "hyCoreCount": 12
         }
       ],
       "week": 2,
@@ -313,31 +313,31 @@
           "id": "testicular-tumors",
           "name": "Testicular Tumors",
           "sourceFile": "Repro Brick 27",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 10
         },
         {
           "id": "benign-prostate-disorders",
           "name": "Benign Prostate Disorders",
           "sourceFile": "Repro Brick 28",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 11
         },
         {
           "id": "prostate-cancer",
           "name": "Prostate Cancer",
           "sourceFile": "Repro Brick 29",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 9
         }
       ],
       "week": 2,
@@ -352,21 +352,21 @@
           "id": "vulvovaginitis",
           "name": "Vulvovaginitis",
           "sourceFile": "Repro Brick 30",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 11
         },
         {
           "id": "urethritis-cervicitis-and-pelvic-inflammatory-disease",
           "name": "Urethritis, Cervicitis, and Pelvic Inflammatory Disease",
           "sourceFile": "Repro Brick 31",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 10
         },
         {
           "id": "orchitis-and-epididymitis",
@@ -382,11 +382,11 @@
           "id": "neisseria-gonorrhoeae-and-chlamydia-trachomatis",
           "name": "Neisseria gonorrhoeae and Chlamydia trachomatis",
           "sourceFile": "Repro Brick 33",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 9
         }
       ],
       "week": 3,
@@ -411,41 +411,41 @@
           "id": "herpes-simplex-and-genital-warts",
           "name": "Herpes Simplex and Genital Warts",
           "sourceFile": "Repro Brick 35",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 11
         },
         {
           "id": "syphilis-and-other-ulcerative-stis",
           "name": "Syphilis and Other Ulcerative STIs",
           "sourceFile": "Repro Brick 36",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "questionCount": 39,
+          "hyCount": 15,
+          "hyCoreCount": 13
         },
         {
           "id": "cervical-cancer",
           "name": "Cervical Cancer",
           "sourceFile": "Repro Brick 37",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 10
         },
         {
           "id": "vulvar-pathologies",
           "name": "Vulvar Pathologies",
           "sourceFile": "Repro Brick 38",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 39,
+          "hyCount": 15,
+          "hyCoreCount": 12
         }
       ],
       "week": 3,
@@ -539,11 +539,11 @@
           "id": "gestational-trophoblastic-diseases",
           "name": "Gestational Trophoblastic Diseases",
           "sourceFile": "Repro Brick 46",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 11
         }
       ],
       "week": 4,
@@ -597,11 +597,11 @@
           "id": "uncomplicated-labor-delivery-and-postpartum-care",
           "name": "Uncomplicated Labor, Delivery, and Postpartum Care",
           "sourceFile": "Repro Brick 50",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 13
         },
         {
           "id": "complications-of-labor-delivery-and-postpartum",
@@ -636,11 +636,11 @@
           "id": "torch-infections",
           "name": "TORCH Infections",
           "sourceFile": "Repro Brick 53",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 39,
+          "hyCount": 15,
+          "hyCoreCount": 12
         },
         {
           "id": "fetal-and-postnatal-circulation",
@@ -685,11 +685,11 @@
           "id": "neonatal-assessment-and-pediatric-milestones",
           "name": "Neonatal Assessment and Pediatric Milestones",
           "sourceFile": "Repro Brick 57",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 37,
+          "hyCount": 13,
+          "hyCoreCount": 10
         }
       ],
       "week": 5,
@@ -704,31 +704,31 @@
           "id": "benign-breast-disorders",
           "name": "Benign Breast Disorders",
           "sourceFile": "Repro Brick 58",
-          "coreCount": 12,
+          "coreCount": 16,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "questionCount": 40,
+          "hyCount": 16,
+          "hyCoreCount": 15
         },
         {
           "id": "breast-cancer-classification-and-pathogenesis",
           "name": "Breast Cancer: Classification and Pathogenesis",
           "sourceFile": "Repro Brick 59",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 11
         },
         {
           "id": "breast-cancer-presentation-and-management",
           "name": "Breast Cancer: Presentation and Management",
           "sourceFile": "Repro Brick 60",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "questionCount": 38,
+          "hyCount": 14,
+          "hyCoreCount": 12
         }
       ],
       "week": 6,
@@ -755,5 +755,5 @@
       "weekSubtitle": "Breast Health & Breast Cancer"
     }
   ],
-  "totalQuestions": 2196
+  "totalQuestions": 2245
 }

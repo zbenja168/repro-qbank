@@ -1143,6 +1143,100 @@
       "tier": "core"
     },
     {
+      "id": "repropic-21-01",
+      "topicId": "uterine-tumors",
+      "topicName": "Uterine Tumors",
+      "stem": "A 40-year-old woman with heavy menstrual bleeding undergoes hysterectomy. The gross specimen (A) and microscopy (B) are shown. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adenomyosis"
+        },
+        {
+          "label": "B",
+          "text": "Endometrial polyp"
+        },
+        {
+          "label": "C",
+          "text": "Leiomyoma"
+        },
+        {
+          "label": "D",
+          "text": "Leiomyosarcoma"
+        },
+        {
+          "label": "E",
+          "text": "Serous carcinoma"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The opened uterus shows multiple well-circumscribed, firm, white, whorled nodules in submucosal, intramural and subserosal positions. Histology shows bland, uniform spindle-shaped smooth muscle cells without atypia, necrosis or mitoses. These are leiomyomas (fibroids), the most common benign tumor of the urogenital tract.",
+        "whyCorrect": "Multiple sharply circumscribed whorled nodules made of bland smooth muscle are classic leiomyomas.",
+        "whyWrongByChoice": {
+          "A": "Adenomyosis is endometrial glands in the myometrium, giving a diffusely enlarged uterus without discrete nodules.",
+          "B": "An endometrial polyp is a soft projection of glands and stroma from the lining.",
+          "D": "Leiomyosarcoma is usually a single soft hemorrhagic mass with atypia, necrosis and many mitoses.",
+          "E": "Serous carcinoma is an epithelial tumor with papillae and high-grade nuclei."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-21-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_21.json"
+    },
+    {
+      "id": "repropic-21-02",
+      "topicId": "uterine-tumors",
+      "topicName": "Uterine Tumors",
+      "stem": "A 58-year-old postmenopausal woman has a uterine mass. The gross specimen (A) and microscopy (B) are shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adenomyosis"
+        },
+        {
+          "label": "B",
+          "text": "Endometrial serous carcinoma"
+        },
+        {
+          "label": "C",
+          "text": "Endometrioid carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Leiomyoma"
+        },
+        {
+          "label": "E",
+          "text": "Leiomyosarcoma"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The gross specimen shows a large, soft, hemorrhagic and necrotic mass flanked by two smaller firm leiomyomas. Histology shows pleomorphic spindle cells with mitotic figures (arrows). This is leiomyosarcoma, distinguished from leiomyoma by nuclear atypia, a high mitotic index and tumor necrosis.",
+        "whyCorrect": "A soft, hemorrhagic, necrotic mass of atypical spindle cells with mitoses (arrows) is leiomyosarcoma; the lecture separates it from leiomyoma by nuclear atypia, mitotic index and necrosis.",
+        "whyWrongByChoice": {
+          "A": "Adenomyosis is endometrial glands within the myometrium, diffusely enlarging the uterus without a hemorrhagic mass.",
+          "B": "Serous carcinoma is an epithelial tumor with papillae and psammoma bodies, not pleomorphic spindle cells.",
+          "C": "Endometrioid carcinoma forms malignant glands from the endometrium, not sheets of spindle cells.",
+          "D": "Leiomyomas are firm, white and whorled with bland spindle cells, like the two flanking nodules, not the central mass."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-21-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_21.json"
+    },
+    {
       "id": "rp22-001",
       "stem": "A 27-year-old woman reports two months of unusually heavy menstrual bleeding and a cycle that has lengthened from 28 to 40 days. Pelvic ultrasound shows a 4-cm thin-walled, fluid-filled right ovarian cyst. The cyst later resolves without treatment. Which cell type in the wall of this lesion was most likely responsible for her menstrual symptoms?",
       "choices": [
@@ -1717,6 +1811,53 @@
       "tier": "core"
     },
     {
+      "id": "repropic-22-01",
+      "topicId": "ovarian-cysts",
+      "topicName": "Ovarian Cysts",
+      "stem": "A 32-year-old woman has chronic pelvic pain. A section through her enlarged ovary is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Corpus luteum cyst"
+        },
+        {
+          "label": "B",
+          "text": "Endometrioma"
+        },
+        {
+          "label": "C",
+          "text": "Follicular cyst"
+        },
+        {
+          "label": "D",
+          "text": "Mature cystic teratoma"
+        },
+        {
+          "label": "E",
+          "text": "Mucinous cystadenoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The ovary contains a cyst filled with dark, old blood: a 'chocolate cyst'. This is an endometrioma, ovarian endometriosis in which ectopic endometrial tissue bleeds cyclically. It causes pelvic pain, especially with menses.",
+        "whyCorrect": "Thick, dark-brown old blood filling the cyst is the gross signature of an endometrioma.",
+        "whyWrongByChoice": {
+          "A": "A corpus luteum cyst has a yellow, convoluted lining.",
+          "C": "A follicular cyst is thin-walled with clear fluid, not old blood.",
+          "D": "A teratoma contains hair, sebum and sometimes teeth.",
+          "E": "A mucinous cystadenoma is multiloculated with glistening mucin."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-22-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_22.json"
+    },
+    {
       "id": "rp23-001",
       "stem": "A 62-year-old woman presents with 3 months of bloating, early satiety, and pelvic discomfort. Examination reveals abdominal distention with a fluid wave and a fixed right adnexal mass. Serum CA-125 is markedly elevated. After debulking surgery, histology of the ovarian mass shows invasive epithelial nests with marked nuclear atypia and brisk mitotic activity and numerous concentric, laminated calcified spheres. Which of the following is the most likely diagnosis?",
       "choices": [
@@ -2283,6 +2424,147 @@
       "topicId": "ovarian-tumors-part-1-of-2",
       "topicName": "Ovarian Tumors (Part 1 of 2)",
       "tier": "core"
+    },
+    {
+      "id": "repropic-23-01",
+      "topicId": "ovarian-tumors-part-1-of-2",
+      "topicName": "Ovarian Tumors (Part 1 of 2)",
+      "stem": "A 62-year-old woman has bilateral adnexal masses. A section of the tumor is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Brenner tumor"
+        },
+        {
+          "label": "B",
+          "text": "Dysgerminoma"
+        },
+        {
+          "label": "C",
+          "text": "Granulosa cell tumor"
+        },
+        {
+          "label": "D",
+          "text": "Mucinous cystadenoma"
+        },
+        {
+          "label": "E",
+          "text": "Serous carcinoma"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The section shows concentric, laminated, calcified spheres (arrow): psammoma bodies. In the ovary they are characteristic of serous tumors, here serous carcinoma, the most common malignant ovarian tumor and often bilateral.",
+        "whyCorrect": "Laminated calcified psammoma bodies point to a serous ovarian neoplasm.",
+        "whyWrongByChoice": {
+          "A": "Brenner tumors show urothelial-type nests in fibrous stroma.",
+          "B": "Dysgerminoma shows sheets of clear 'fried-egg' cells with lymphocytes.",
+          "C": "Granulosa cell tumors show Call-Exner bodies.",
+          "D": "Mucinous tumors are lined by tall mucin-filled columnar cells, without psammoma bodies."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-23-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_23.json"
+    },
+    {
+      "id": "repropic-23-02",
+      "topicId": "ovarian-tumors-part-1-of-2",
+      "topicName": "Ovarian Tumors (Part 1 of 2)",
+      "stem": "A large unilateral ovarian mass is removed. The cut surface (A) and microscopy (B) are shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Endometrioma"
+        },
+        {
+          "label": "B",
+          "text": "Follicular cyst"
+        },
+        {
+          "label": "C",
+          "text": "Mature cystic teratoma"
+        },
+        {
+          "label": "D",
+          "text": "Mucinous cystadenoma"
+        },
+        {
+          "label": "E",
+          "text": "Serous cystadenoma"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The cut surface is multicystic with delicate septa and glistening gelatinous contents. Histology shows cysts lined by a single layer of tall columnar cells with apical mucin. This is a mucinous cystadenoma, which can grow very large and is usually unilateral.",
+        "whyCorrect": "Many locules of glistening mucin lined by tall mucin-producing columnar epithelium define a mucinous cystadenoma.",
+        "whyWrongByChoice": {
+          "A": "An endometrioma is filled with dark old blood.",
+          "B": "A follicular cyst is a single thin-walled cyst with clear fluid.",
+          "C": "A teratoma contains hair, keratin and other germ-layer tissues.",
+          "E": "A serous cystadenoma is usually unilocular, with clear fluid and ciliated cells."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-23-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_23.json"
+    },
+    {
+      "id": "repropic-23-03",
+      "topicId": "ovarian-tumors-part-1-of-2",
+      "topicName": "Ovarian Tumors (Part 1 of 2)",
+      "stem": "Findings at laparotomy (A) and microscopy of the peritoneal material (B) are shown. The primary tumor is most often found in which organ?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Appendix"
+        },
+        {
+          "label": "B",
+          "text": "Endometrium"
+        },
+        {
+          "label": "C",
+          "text": "Fallopian tube"
+        },
+        {
+          "label": "D",
+          "text": "Pancreas"
+        },
+        {
+          "label": "E",
+          "text": "Stomach"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The peritoneal cavity is filled with gelatinous mucinous material, and histology shows pools of mucin with scattered mucinous epithelium. This is pseudomyxoma peritonei. Once attributed to ovarian mucinous tumors, it is now known to arise mostly from an extra-ovarian source, usually the appendix.",
+        "whyCorrect": "The lecture states that pseudomyxoma peritonei now mostly comes from the appendix.",
+        "whyWrongByChoice": {
+          "B": "Endometrial cancers do not produce mucinous ascites.",
+          "C": "Tubal (high-grade serous) cancers spread as solid peritoneal implants, not mucin.",
+          "D": "Pancreatic mucinous neoplasms rarely cause pseudomyxoma peritonei.",
+          "E": "Gastric cancer spreading to the ovary gives Krukenberg tumors with signet-ring cells, not pseudomyxoma."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-23-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_23.json"
     },
     {
       "id": "rp24-001",
@@ -2856,6 +3138,147 @@
       "topicId": "ovarian-tumors-part-2-of-2",
       "topicName": "Ovarian Tumors (Part 2 of 2)",
       "tier": "core"
+    },
+    {
+      "id": "repropic-24-01",
+      "topicId": "ovarian-tumors-part-2-of-2",
+      "topicName": "Ovarian Tumors (Part 2 of 2)",
+      "stem": "A 55-year-old woman has an ovarian mass removed. A section is shown. Which serum marker is most useful to monitor for recurrence?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alpha-fetoprotein"
+        },
+        {
+          "label": "B",
+          "text": "Beta-hCG"
+        },
+        {
+          "label": "C",
+          "text": "CA-125"
+        },
+        {
+          "label": "D",
+          "text": "Inhibin"
+        },
+        {
+          "label": "E",
+          "text": "Lactate dehydrogenase"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Sheets of tumor cells are punctuated by small follicle-like rosettes containing eosinophilic material: Call-Exner bodies. This is a granulosa cell tumor, which makes estrogen (causing endometrial hyperplasia and postmenopausal bleeding) and secretes inhibin, used to monitor for recurrence.",
+        "whyCorrect": "Call-Exner bodies identify a granulosa cell tumor, whose tumor marker is inhibin.",
+        "whyWrongByChoice": {
+          "A": "AFP marks yolk sac tumors.",
+          "B": "Beta-hCG marks choriocarcinoma.",
+          "C": "CA-125 marks epithelial (especially serous) carcinomas.",
+          "E": "LDH is the marker for dysgerminoma."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-24-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_24.json"
+    },
+    {
+      "id": "repropic-24-02",
+      "topicId": "ovarian-tumors-part-2-of-2",
+      "topicName": "Ovarian Tumors (Part 2 of 2)",
+      "stem": "A 19-year-old woman has a solid ovarian mass. The cut surface (left) and microscopy (right) are shown. Which serum marker is most likely elevated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alpha-fetoprotein"
+        },
+        {
+          "label": "B",
+          "text": "Anti-Mullerian hormone"
+        },
+        {
+          "label": "C",
+          "text": "CA-125"
+        },
+        {
+          "label": "D",
+          "text": "Estradiol"
+        },
+        {
+          "label": "E",
+          "text": "Lactate dehydrogenase"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Grossly the tumor is solid, lobulated and fleshy tan. Microscopically it is sheets of large cells with central round nuclei and clear cytoplasm ('fried-egg' cells), separated by septa containing lymphocytes. This is a dysgerminoma, the ovarian counterpart of seminoma, associated with raised LDH.",
+        "whyCorrect": "Fried-egg cells with lymphocyte-rich septa in a young woman indicate dysgerminoma, whose marker is LDH.",
+        "whyWrongByChoice": {
+          "A": "AFP is the yolk sac tumor marker.",
+          "B": "Anti-Mullerian hormone, like inhibin, marks granulosa cell tumors.",
+          "C": "CA-125 marks epithelial ovarian cancer.",
+          "D": "Estradiol excess suggests a granulosa cell tumor."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-24-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_24.json"
+    },
+    {
+      "id": "repropic-24-04",
+      "topicId": "ovarian-tumors-part-2-of-2",
+      "topicName": "Ovarian Tumors (Part 2 of 2)",
+      "stem": "A 50-year-old woman has an ovarian mass. The tumor is shown grossly (left) and microscopically (right). What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dysgerminoma"
+        },
+        {
+          "label": "B",
+          "text": "Fibroma"
+        },
+        {
+          "label": "C",
+          "text": "Granulosa cell tumor"
+        },
+        {
+          "label": "D",
+          "text": "Serous cystadenoma"
+        },
+        {
+          "label": "E",
+          "text": "Thecoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The tumor is well circumscribed with a firm, homogeneous white cut surface and is made of bland, collagen-producing spindle cells. This is an ovarian fibroma. With ascites and a (usually right) pleural effusion it forms Meigs syndrome, which resolves when the tumor is removed.",
+        "whyCorrect": "A solid, white, collagenous spindle-cell ovarian tumor is a fibroma, the tumor of Meigs syndrome.",
+        "whyWrongByChoice": {
+          "A": "Dysgerminoma is fleshy tan with fried-egg cells and lymphocytes.",
+          "C": "Granulosa cell tumors are often yellow and show Call-Exner bodies.",
+          "D": "A serous cystadenoma is a thin-walled cyst, not a solid mass.",
+          "E": "Thecoma has a yellow cut surface from lipid-laden cells."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-24-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_24.json"
     }
   ]
 }

@@ -576,6 +576,53 @@
       "hy": true
     },
     {
+      "id": "repropic-01-01",
+      "topicId": "anatomy-histology-female-reproductive-system",
+      "topicName": "Anatomy and Histology of the Female Reproductive System",
+      "stem": "This section is from the uterine cervix. Which lesion most often arises at the site marked by the arrow?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bartholin gland cyst"
+        },
+        {
+          "label": "B",
+          "text": "Endocervical polyp"
+        },
+        {
+          "label": "C",
+          "text": "Endometrial atypical hyperplasia"
+        },
+        {
+          "label": "D",
+          "text": "Mesonephric (Gartner) duct cyst"
+        },
+        {
+          "label": "E",
+          "text": "Squamous intraepithelial lesion"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The arrow marks the squamocolumnar junction (transformation zone), where the stratified squamous epithelium of the ectocervix meets the simple columnar epithelium of the endocervix. The lecture names it the most common site of cervical dysplasia and squamous cell carcinoma; its metaplastic cells are the most vulnerable to HPV.",
+        "whyCorrect": "The abrupt change from a single layer of tall columnar cells (top) to multilayered squamous cells (bottom) is the transformation zone, the usual origin of squamous intraepithelial lesions.",
+        "whyWrongByChoice": {
+          "A": "Bartholin cysts arise in the vulvar vestibular glands, not the cervix.",
+          "B": "Endocervical polyps are benign projections from the endocervical canal, not the usual site of dysplasia.",
+          "C": "Endometrial hyperplasia arises in the lining of the uterine body, not at the cervical junction.",
+          "D": "Gartner duct cysts are mesonephric remnants in the lateral vaginal wall."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-01-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_01.json"
+    },
+    {
       "id": "rp02-001",
       "stem": "A 24-year-old man presents with a dull ache in the left side of his scrotum. On examination, there is a soft, compressible mass superior to the left testis with a 'bag of worms' texture. Which of the following anatomic features best explains why this condition occurs more often on the left side?",
       "choices": [

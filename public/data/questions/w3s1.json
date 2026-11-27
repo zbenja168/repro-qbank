@@ -580,6 +580,100 @@
       "tier": "core"
     },
     {
+      "id": "repropic-30-01",
+      "topicId": "vulvovaginitis",
+      "topicName": "Vulvovaginitis",
+      "stem": "A 27-year-old woman has vaginal discharge. A cell from a Gram-stained smear of the discharge is shown. Which additional finding is expected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abundant neutrophils on wet mount"
+        },
+        {
+          "label": "B",
+          "text": "Budding yeast and pseudohyphae on KOH"
+        },
+        {
+          "label": "C",
+          "text": "Fishy odor when KOH is added"
+        },
+        {
+          "label": "D",
+          "text": "Strawberry cervix on speculum exam"
+        },
+        {
+          "label": "E",
+          "text": "Vaginal pH below 4.5"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The squamous epithelial cell is covered with adherent coccobacilli so that its borders are obscured: a clue cell. Clue cells indicate bacterial vaginosis (Gardnerella overgrowth), which also gives a positive whiff (amine) test with 10% KOH and a vaginal pH above 4.5. Treatment is metronidazole.",
+        "whyCorrect": "Clue cells mean bacterial vaginosis, which releases a fishy amine odor on the KOH whiff test.",
+        "whyWrongByChoice": {
+          "A": "Bacterial vaginosis characteristically causes little inflammation and few neutrophils.",
+          "B": "Budding yeast and pseudohyphae indicate vulvovaginal candidiasis.",
+          "D": "Strawberry cervix is a sign of trichomoniasis.",
+          "E": "Bacterial vaginosis raises the vaginal pH above 4.5."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-30-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_30.json"
+    },
+    {
+      "id": "repropic-30-02",
+      "topicId": "vulvovaginitis",
+      "topicName": "Vulvovaginitis",
+      "stem": "A 24-year-old woman has vaginal discharge and dysuria. The organisms shown are seen on a stained smear. What is the treatment of choice?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clindamycin cream"
+        },
+        {
+          "label": "B",
+          "text": "Fluconazole"
+        },
+        {
+          "label": "C",
+          "text": "Oral metronidazole"
+        },
+        {
+          "label": "D",
+          "text": "Topical clotrimazole"
+        },
+        {
+          "label": "E",
+          "text": "Topical metronidazole gel"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The organisms are pear-shaped protozoa with a single nucleus and anterior flagella: Trichomonas vaginalis. It causes trichomoniasis with frothy yellow-green discharge and strawberry cervix. Oral metronidazole for the patient and partners is the drug of choice; topical metronidazole is ineffective.",
+        "whyCorrect": "Trichomonas is treated with oral metronidazole, as the lecture states; topical forms do not work.",
+        "whyWrongByChoice": {
+          "A": "Clindamycin cream is a bacterial vaginosis option and does not cure trichomoniasis.",
+          "B": "Fluconazole treats candidiasis.",
+          "D": "Clotrimazole treats candidiasis.",
+          "E": "The lecture states that topical metronidazole is ineffective for Trichomonas."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-30-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_30.json"
+    },
+    {
       "id": "rp31-001",
       "stem": "A 23-year-old man has had 2 days of painful urination and a copious, frankly purulent penile discharge that began abruptly. There are no lesions on the external genitalia. Which of the following organisms is the most likely cause?",
       "choices": [
@@ -1151,6 +1245,53 @@
       "topicId": "urethritis-cervicitis-and-pelvic-inflammatory-disease",
       "topicName": "Urethritis, Cervicitis, and Pelvic Inflammatory Disease",
       "tier": "core"
+    },
+    {
+      "id": "repropic-31-01",
+      "topicId": "urethritis-cervicitis-and-pelvic-inflammatory-disease",
+      "topicName": "Urethritis, Cervicitis, and Pelvic Inflammatory Disease",
+      "stem": "A 24-year-old woman with recent lower abdominal pain, cervical motion tenderness and fever now has sharp right upper quadrant pain that worsens with deep breathing. Laparoscopic view of the space between the liver and the anterior abdominal wall is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute calculous cholecystitis"
+        },
+        {
+          "label": "B",
+          "text": "Acute viral hepatitis"
+        },
+        {
+          "label": "C",
+          "text": "Budd–Chiari syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Fitz-Hugh–Curtis syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Hepatic abscess"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Thin, fibrous 'violin-string' adhesions run from the liver capsule to the anterior abdominal wall. This is Fitz-Hugh–Curtis syndrome, a perihepatitis that complicates about 10% of PID cases.",
+        "whyCorrect": "Perihepatitis inflames the Glisson capsule, not the liver parenchyma. Healing leaves the classic violin-string adhesions seen at laparoscopy, with RUQ pain that is worse on breathing.",
+        "whyWrongByChoice": {
+          "A": "Cholecystitis inflames the gallbladder wall; it does not produce string-like adhesions from the liver capsule to the abdominal wall, and it is not a complication of PID.",
+          "B": "Viral hepatitis inflames the parenchyma and does not cause adhesions between the capsule and the abdominal wall.",
+          "C": "Hepatic venous outflow obstruction causes hepatomegaly and ascites, not capsular adhesions.",
+          "E": "An abscess is a parenchymal collection; the liver surface here shows only thin capsular adhesions."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-31-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_31.json"
     },
     {
       "id": "rp32-001",
@@ -2310,6 +2451,53 @@
       "topicId": "neisseria-gonorrhoeae-and-chlamydia-trachomatis",
       "topicName": "Neisseria gonorrhoeae and Chlamydia trachomatis",
       "tier": "core"
+    },
+    {
+      "id": "repropic-33-01",
+      "topicId": "neisseria-gonorrhoeae-and-chlamydia-trachomatis",
+      "topicName": "Neisseria gonorrhoeae and Chlamydia trachomatis",
+      "stem": "A 22-year-old man has dysuria and urethral discharge. A Gram stain of the discharge is shown. Which organism is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chlamydia trachomatis"
+        },
+        {
+          "label": "B",
+          "text": "Mycoplasma genitalium"
+        },
+        {
+          "label": "C",
+          "text": "Neisseria gonorrhoeae"
+        },
+        {
+          "label": "D",
+          "text": "Staphylococcus saprophyticus"
+        },
+        {
+          "label": "E",
+          "text": "Trichomonas vaginalis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Numerous neutrophils contain small, pink (Gram-negative), kidney-bean-shaped diplococci. Intracellular Gram-negative diplococci in a urethral smear are diagnostic of gonorrhea.",
+        "whyCorrect": "N. gonorrhoeae is a Gram-negative diplococcus. A urethral Gram stain from a symptomatic man showing it inside neutrophils is enough to diagnose gonococcal urethritis.",
+        "whyWrongByChoice": {
+          "A": "Chlamydia is an obligate intracellular organism that lacks classic peptidoglycan and is not seen on Gram stain; the smear would show neutrophils without organisms.",
+          "B": "Mycoplasma has no cell wall and cannot be seen on Gram stain.",
+          "D": "This urinary pathogen is a Gram-positive coccus in clusters, not a Gram-negative diplococcus inside neutrophils.",
+          "E": "Trichomonas is a motile flagellated protozoan seen on wet mount, far larger than the tiny paired cocci here."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-33-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_33.json"
     }
   ]
 }

@@ -1719,6 +1719,100 @@
       "hy": true
     },
     {
+      "id": "repropic-27-01",
+      "topicId": "testicular-tumors",
+      "topicName": "Testicular Tumors",
+      "stem": "A 35-year-old man has a painless testicular mass. Serum AFP is normal. The cut surface of the orchiectomy specimen is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Choriocarcinoma"
+        },
+        {
+          "label": "B",
+          "text": "Embryonal carcinoma"
+        },
+        {
+          "label": "C",
+          "text": "Leydig cell tumor"
+        },
+        {
+          "label": "D",
+          "text": "Seminoma"
+        },
+        {
+          "label": "E",
+          "text": "Yolk sac tumor"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The tumor is well demarcated, pale, fleshy and homogeneous, without hemorrhage or necrosis. This is the classic gross appearance of seminoma, the most common single germ cell tumor, which does not secrete AFP and has an excellent prognosis.",
+        "whyCorrect": "A homogeneous, pale, fleshy germ cell tumor with normal AFP fits seminoma.",
+        "whyWrongByChoice": {
+          "A": "Choriocarcinoma is hemorrhagic and secretes very high beta-hCG.",
+          "B": "Embryonal carcinoma is poorly demarcated with hemorrhage and necrosis.",
+          "C": "Leydig cell tumors are golden brown.",
+          "E": "Yolk sac tumors secrete AFP and have a mucoid cut surface."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-27-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_27.json"
+    },
+    {
+      "id": "repropic-27-02",
+      "topicId": "testicular-tumors",
+      "topicName": "Testicular Tumors",
+      "stem": "A 30-year-old man has a testicular mass. The tumor cells are shown; the arrows mark cytoplasmic inclusions. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Embryonal carcinoma"
+        },
+        {
+          "label": "B",
+          "text": "Leydig cell tumor"
+        },
+        {
+          "label": "C",
+          "text": "Seminoma"
+        },
+        {
+          "label": "D",
+          "text": "Sertoli cell tumor"
+        },
+        {
+          "label": "E",
+          "text": "Teratoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The cells are polygonal with round nuclei and abundant eosinophilic cytoplasm, and the arrows mark rod-shaped eosinophilic cytoplasmic inclusions: Reinke crystals. These identify a Leydig cell tumor, which makes testosterone; conversion to estradiol can cause gynecomastia.",
+        "whyCorrect": "Reinke crystals are the hallmark of Leydig cells and Leydig cell tumors.",
+        "whyWrongByChoice": {
+          "A": "Embryonal carcinoma shows primitive pleomorphic cells in glands and sheets.",
+          "C": "Seminoma shows clear cells with lymphocytes and no Reinke crystals.",
+          "D": "Sertoli cell tumors form tubules and lack Reinke crystals.",
+          "E": "Teratoma contains tissues from several germ layers."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-27-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_27.json"
+    },
+    {
       "id": "rp28-001",
       "stem": "A 68-year-old man reports 8 months of waking three times nightly to urinate, a weak stream with hesitancy, terminal dribbling, and a sensation of incomplete bladder emptying. Digital rectal examination reveals a smooth, firm, symmetrically enlarged, nontender prostate without nodules. Urinalysis and serum creatinine are normal. Which of the following is the most likely diagnosis?",
       "choices": [
@@ -2293,6 +2387,53 @@
       "tier": "core"
     },
     {
+      "id": "repropic-28-01",
+      "topicId": "benign-prostate-disorders",
+      "topicName": "Benign Prostate Disorders",
+      "stem": "A cross-section of the prostate from a 68-year-old man is shown. The process shown arises mainly in which region of the gland?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior fibromuscular stroma"
+        },
+        {
+          "label": "B",
+          "text": "Central zone"
+        },
+        {
+          "label": "C",
+          "text": "Peripheral zone"
+        },
+        {
+          "label": "D",
+          "text": "Prostatic capsule"
+        },
+        {
+          "label": "E",
+          "text": "Transition zone"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The prostate is enlarged by many well-defined nodules, some with small cystic spaces, compressing the slit-like urethra in the center. This is benign prostatic hyperplasia, which arises mainly in the transition (periurethral) zone; that is why it obstructs urine flow early.",
+        "whyCorrect": "Periurethral nodules compressing the urethra are BPH, which originates in the transition zone.",
+        "whyWrongByChoice": {
+          "A": "Anterior fibromuscular stroma is not the source of these glandular nodules.",
+          "B": "The central zone rarely gives rise to BPH or carcinoma.",
+          "C": "The peripheral zone is where most prostate adenocarcinomas arise.",
+          "D": "The capsule is the outer fibromuscular layer; these nodules arise deep, around the urethra."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-28-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_28.json"
+    },
+    {
       "id": "rp29-001",
       "stem": "A 63-year-old man undergoes a routine health maintenance examination. Digital rectal examination reveals a firm, irregular nodule on the posterior surface of the prostate, and subsequent biopsy demonstrates adenocarcinoma. In which of the following regions of the prostate did this tumor most likely arise?",
       "choices": [
@@ -2862,6 +3003,53 @@
       "topicId": "prostate-cancer",
       "topicName": "Prostate Cancer",
       "tier": "core"
+    },
+    {
+      "id": "repropic-29-01",
+      "topicId": "prostate-cancer",
+      "topicName": "Prostate Cancer",
+      "stem": "A 72-year-old man has back pain. A sagittal section of his vertebral column at autopsy is shown. Which primary tumor most likely produced these lesions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Multiple myeloma"
+        },
+        {
+          "label": "B",
+          "text": "Prostatic adenocarcinoma"
+        },
+        {
+          "label": "C",
+          "text": "Renal cell carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Small cell lung carcinoma"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid follicular carcinoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Multiple vertebral bodies contain pale, dense, bone-forming (sclerotic) deposits. These are osteoblastic metastases, which in men point strongly to prostate adenocarcinoma.",
+        "whyCorrect": "In men, osteoblastic vertebral metastases are classic for prostate cancer.",
+        "whyWrongByChoice": {
+          "A": "Myeloma produces punched-out lytic lesions.",
+          "C": "Renal cell carcinoma metastases are lytic and vascular.",
+          "D": "Small cell lung carcinoma metastases are mostly lytic.",
+          "E": "Thyroid cancer metastases to bone are typically lytic."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-29-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_29.json"
     }
   ]
 }

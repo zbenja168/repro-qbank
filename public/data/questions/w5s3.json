@@ -1721,6 +1721,53 @@
       "topicName": "Neonatal Assessment and Pediatric Milestones",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "repropic-57-01",
+      "topicId": "neonatal-assessment-and-pediatric-milestones",
+      "topicName": "Neonatal Assessment and Pediatric Milestones",
+      "stem": "A term newborn is examined 5 minutes after birth. She is crying vigorously, moving all limbs, and has a heart rate of 140/min. Her lips and trunk are pink, and her foot is shown. What is the most likely explanation for the appearance of her foot?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cyanotic congenital heart disease"
+        },
+        {
+          "label": "B",
+          "text": "Methemoglobinemia"
+        },
+        {
+          "label": "C",
+          "text": "Neonatal polycythemia"
+        },
+        {
+          "label": "D",
+          "text": "Normal immature peripheral circulation"
+        },
+        {
+          "label": "E",
+          "text": "Persistent pulmonary hypertension of the newborn"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The foot and toes are bluish while the trunk and lips are pink. This is acrocyanosis, a common normal newborn finding caused by sluggish blood flow through immature peripheral capillaries. It scores 1 point for color on the Apgar.",
+        "whyCorrect": "Acrocyanosis is blue hands and feet with pink central skin. It is benign and transient, and it scores Apgar color 1 rather than 2.",
+        "whyWrongByChoice": {
+          "A": "Cyanotic heart disease causes central cyanosis of the lips, tongue and trunk, which are pink here.",
+          "B": "Methemoglobinemia gives generalized, central slate-gray cyanosis that does not spare the trunk and lips.",
+          "C": "Polycythemia makes the whole newborn ruddy or plethoric, with possible central cyanosis, not isolated blue feet.",
+          "E": "PPHN causes hypoxemia with central cyanosis and respiratory distress, not blue extremities in a vigorous, pink-centered infant."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-57-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_57.json"
     }
   ]
 }

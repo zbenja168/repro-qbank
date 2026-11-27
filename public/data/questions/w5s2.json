@@ -583,6 +583,147 @@
       "hy": true
     },
     {
+      "id": "repropic-53-01",
+      "topicId": "torch-infections",
+      "topicName": "TORCH Infections",
+      "stem": "A 5-month-old infant has seizures and developmental delay. Head CT is shown. Which congenital infection is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Rubella virus"
+        },
+        {
+          "label": "D",
+          "text": "Toxoplasma gondii"
+        },
+        {
+          "label": "E",
+          "text": "Treponema pallidum"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Multiple nodular calcifications are scattered diffusely through the brain parenchyma rather than lining the ventricles. Diffuse intracranial calcification is the classic CT finding of congenital toxoplasmosis.",
+        "whyCorrect": "The lecture lists chorioretinitis, hydrocephalus and diffuse intracranial calcifications as the triad of congenital toxoplasmosis. CMV calcifications are periventricular instead.",
+        "whyWrongByChoice": {
+          "A": "CMV classically causes periventricular calcifications that line the ventricles, along with sensorineural hearing loss.",
+          "B": "Congenital or neonatal HSV causes skin, eye and mouth vesicles, encephalitis, or destructive changes, not scattered nodular calcifications.",
+          "C": "Congenital rubella classically causes cataracts, sensorineural deafness and PDA, not this pattern of diffuse calcification.",
+          "E": "Congenital syphilis causes rhinitis, rash, bone changes and later Hutchinson teeth, not diffuse intracranial calcifications."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-53-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_53.json"
+    },
+    {
+      "id": "repropic-53-02",
+      "topicId": "torch-infections",
+      "topicName": "TORCH Infections",
+      "stem": "A 2-year-old boy has had this rash for 2 days after a mild febrile illness. His mother is 18 weeks pregnant and has no immunity to the causative virus. Which complication is her fetus at greatest risk of?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cataracts and patent ductus arteriosus"
+        },
+        {
+          "label": "B",
+          "text": "Chorioretinitis and hydrocephalus"
+        },
+        {
+          "label": "C",
+          "text": "Hutchinson teeth and saber shins"
+        },
+        {
+          "label": "D",
+          "text": "Hydrops fetalis"
+        },
+        {
+          "label": "E",
+          "text": "Periventricular calcifications"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Bright red 'slapped cheeks' with a lacy, reticular rash on the trunk and arms are erythema infectiosum (fifth disease) from parvovirus B19. In pregnancy, parvovirus infects fetal erythroid precursors, causing severe anemia and hydrops fetalis.",
+        "whyCorrect": "Parvovirus B19 targets red-cell precursors. Fetal infection, riskiest before 20 weeks, can cause aplastic anemia, high-output heart failure and hydrops fetalis.",
+        "whyWrongByChoice": {
+          "A": "Cataracts, PDA and deafness are the classic triad of congenital rubella.",
+          "B": "Chorioretinitis with hydrocephalus and diffuse calcifications suggests congenital toxoplasmosis.",
+          "C": "These are late signs of congenital syphilis.",
+          "E": "Periventricular calcifications and hearing loss are the classic findings of congenital CMV."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-53-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_53.json"
+    },
+    {
+      "id": "repropic-53-03",
+      "topicId": "torch-infections",
+      "topicName": "TORCH Infections",
+      "stem": "A 10-day-old boy is brought in with the findings shown. He was born vaginally at term, and his mother reported no illness or rash during pregnancy. Which organism is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chlamydia trachomatis"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Neisseria gonorrhoeae"
+        },
+        {
+          "label": "D",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The newborn has vesicular, ulcerating lesions on the forehead and nose, with swollen, inflamed eyes. This is the skin, eye and mouth (SEM) form of neonatal HSV infection, usually acquired from asymptomatic maternal shedding at vaginal delivery.",
+        "whyCorrect": "The lecture describes neonatal HSV in three forms: SEM disease, CNS disease and disseminated disease. SEM disease shows vesicular, ulcerating lesions around the eyes, mouth and forehead in the first weeks of life.",
+        "whyWrongByChoice": {
+          "A": "Chlamydial conjunctivitis appears at 5–14 days with watery-to-mucopurulent discharge but no skin vesicles.",
+          "C": "Gonococcal ophthalmia appears at 2–5 days with copious purulent discharge, without vesicles on the face.",
+          "D": "Staphylococcal scalded skin causes diffuse erythema with flaccid bullae and sloughing, not grouped vesicles with conjunctivitis.",
+          "E": "Neonatal varicella follows maternal chickenpox around delivery, which this mother did not have."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-53-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_53.json"
+    },
+    {
       "id": "rp54-001",
       "stem": "Doppler ultrasonography of a fetus at 30 weeks' gestation shows that about half of the blood in the umbilical vein enters a channel that drains into the inferior vena cava. This channel allows oxygenated placental blood to bypass which of the following fetal organs?",
       "choices": [

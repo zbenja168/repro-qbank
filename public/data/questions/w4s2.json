@@ -2293,6 +2293,100 @@
       "topicName": "Gestational Trophoblastic Diseases",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "repropic-46-01",
+      "topicId": "gestational-trophoblastic-diseases",
+      "topicName": "Gestational Trophoblastic Diseases",
+      "stem": "A 19-year-old woman has vaginal bleeding at 11 weeks of gestation. The evacuated uterine contents are shown; no fetal tissue is identified. What is the most likely karyotype of this tissue?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "45,X"
+        },
+        {
+          "label": "B",
+          "text": "46,XX"
+        },
+        {
+          "label": "C",
+          "text": "47,XXY"
+        },
+        {
+          "label": "D",
+          "text": "69,XXY"
+        },
+        {
+          "label": "E",
+          "text": "92,XXXY"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The specimen is entirely made of translucent, grape-like vesicles (hydropic chorionic villi) without fetal parts. This is a complete hydatidiform mole, most often 46,XX, with all chromosomes paternal.",
+        "whyCorrect": "A complete mole forms when an empty ovum is fertilized by one sperm that duplicates (46,XX) or, less often, by two sperm (46,XX or 46,XY). Diffuse villous swelling and no fetal tissue separate it from the triploid partial mole.",
+        "whyWrongByChoice": {
+          "A": "Monosomy X causes Turner syndrome and some miscarriages, not a molar pregnancy.",
+          "C": "47,XXY is Klinefelter syndrome, not a gestational trophoblastic disease.",
+          "D": "A triploid karyotype (one ovum fertilized by two sperm) is the partial mole, which has fetal parts and only focal villous swelling.",
+          "E": "Tetraploidy is not the typical karyotype of a hydatidiform mole."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-46-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_46.json"
+    },
+    {
+      "id": "repropic-46-02",
+      "topicId": "gestational-trophoblastic-diseases",
+      "topicName": "Gestational Trophoblastic Diseases",
+      "stem": "A 33-year-old woman had a molar pregnancy evacuated 4 months ago. Her β-hCG is now rising, and chest imaging shows several lung nodules. Her hysterectomy specimen is shown. What would microscopy of this tumor most likely show?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hydropic villi with trophoblastic hyperplasia"
+        },
+        {
+          "label": "B",
+          "text": "Schiller–Duval bodies"
+        },
+        {
+          "label": "C",
+          "text": "Sheets of cytotrophoblast and syncytiotrophoblast"
+        },
+        {
+          "label": "D",
+          "text": "Sheets of intermediate trophoblast infiltrating myometrium"
+        },
+        {
+          "label": "E",
+          "text": "Whorled bundles of smooth muscle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The uterus contains a bulky, dark, hemorrhagic and necrotic mass. After a molar pregnancy, with rising β-hCG and lung metastases, this is gestational choriocarcinoma, made of sheets of cytotrophoblast and syncytiotrophoblast without villi.",
+        "whyCorrect": "The lecture describes choriocarcinoma as a hemorrhagic, necrotic tumor made of the two placental cell types, cytotrophoblast and syncytiotrophoblast. It has no chorionic villi and spreads early to the lungs.",
+        "whyWrongByChoice": {
+          "A": "These are the features of a hydatidiform mole. Choriocarcinoma characteristically has no chorionic villi.",
+          "B": "Schiller–Duval bodies mark yolk sac tumor, a germ cell tumor of the ovary or testis.",
+          "D": "A placental site trophoblastic tumor is made of intermediate trophoblast, makes little β-hCG, and is less hemorrhagic.",
+          "E": "Whorled smooth muscle bundles are a leiomyoma, a firm white-tan mass, not a hemorrhagic one."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-46-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_46.json"
     }
   ]
 }

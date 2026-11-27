@@ -1163,6 +1163,100 @@
       "hy": true
     },
     {
+      "id": "repropic-35-01",
+      "topicId": "herpes-simplex-and-genital-warts",
+      "topicName": "Herpes Simplex and Genital Warts",
+      "stem": "A 27-year-old dental hygienist has had painful lesions on her fingers for 3 days, preceded by local tingling. Her hand is shown. Which organism is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coxsackievirus A16"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus type 1"
+        },
+        {
+          "label": "C",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "label": "D",
+          "text": "Streptococcus pyogenes (group A)"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Grouped vesicles on an erythematous base over the fingers are herpetic whitlow. It is classically caused by HSV-1 inoculated from oral secretions, a known hazard for dental and health care workers.",
+        "whyCorrect": "The lecture lists herpetic whitlow, along with gingivostomatitis and keratoconjunctivitis, as a typical HSV-1 manifestation. Tingling before clustered vesicles is the HSV prodrome.",
+        "whyWrongByChoice": {
+          "A": "Hand-foot-and-mouth disease causes small oval vesicles on the palms and soles with oral ulcers, usually in children, not grouped vesicles over the fingers.",
+          "C": "Staphylococcal paronychia or felon gives a single purulent, fluctuant collection, not clusters of vesicles.",
+          "D": "Streptococcal skin infection gives cellulitis or honey-crusted impetigo, not grouped vesicles on an erythematous base.",
+          "E": "Zoster follows a dermatome and occurs mostly in older or immunocompromised adults. It is not an occupational finger infection after contact with oral secretions."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-35-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_35.json"
+    },
+    {
+      "id": "repropic-35-02",
+      "topicId": "herpes-simplex-and-genital-warts",
+      "topicName": "Herpes Simplex and Genital Warts",
+      "stem": "A 30-year-old man has painless perianal lesions that have slowly enlarged over several months. They are shown in the image. Which HPV types most commonly cause these lesions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "HPV 1 and 2"
+        },
+        {
+          "label": "B",
+          "text": "HPV 3 and 10"
+        },
+        {
+          "label": "C",
+          "text": "HPV 6 and 11"
+        },
+        {
+          "label": "D",
+          "text": "HPV 16 and 18"
+        },
+        {
+          "label": "E",
+          "text": "HPV 31 and 33"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Multiple soft, cauliflower-like, papillomatous lesions around the anus are condylomata acuminata (anogenital warts). They are caused by low-risk HPV 6 and 11.",
+        "whyCorrect": "The lecture states that HPV-6 and HPV-11 cause anogenital warts (condyloma acuminatum). The exophytic, warty, clustered morphology shown is typical.",
+        "whyWrongByChoice": {
+          "A": "These types cause common (verruca vulgaris) and plantar warts on the hands and feet, not anogenital warts.",
+          "B": "These types cause flat warts (verruca plana) on the face and hands.",
+          "D": "These are high-risk oncogenic types that cause dysplasia and carcinoma, not typical condylomata acuminata.",
+          "E": "These are also high-risk types linked to intraepithelial neoplasia and cancer, not benign genital warts."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-35-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_35.json"
+    },
+    {
       "id": "rp36-001",
       "stem": "A 24-year-old man comes to the clinic because of a sore on the shaft of his penis that appeared 3 weeks after unprotected intercourse with a new partner. Examination shows a firm, round, 1.5-cm ulcer that is not tender, with mild bilateral inguinal lymphadenopathy. Which of the following best describes the organism most likely responsible?",
       "choices": [
@@ -1742,6 +1836,147 @@
       "hy": true
     },
     {
+      "id": "repropic-36-01",
+      "topicId": "syphilis-and-other-ulcerative-stis",
+      "topicName": "Syphilis and Other Ulcerative STIs",
+      "stem": "A scraping from the base of a genital ulcer in a 29-year-old man is examined with the technique shown. Which organism is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Borrelia burgdorferi"
+        },
+        {
+          "label": "B",
+          "text": "Chlamydia trachomatis"
+        },
+        {
+          "label": "C",
+          "text": "Haemophilus ducreyi"
+        },
+        {
+          "label": "D",
+          "text": "Klebsiella granulomatis"
+        },
+        {
+          "label": "E",
+          "text": "Treponema pallidum"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Darkfield microscopy shows a thin, tightly coiled spirochete glowing against a black background. From a genital ulcer, this is Treponema pallidum, the cause of syphilis.",
+        "whyCorrect": "T. pallidum is too thin to see on Gram stain, so it is detected directly from chancre exudate by darkfield microscopy, as the lecture describes.",
+        "whyWrongByChoice": {
+          "A": "Borrelia is a spirochete, but it causes Lyme disease (erythema migrans), not a genital ulcer.",
+          "B": "The L1–L3 serovars cause lymphogranuloma venereum, but Chlamydia is an obligate intracellular organism and is not seen as a free spiral organism.",
+          "C": "H. ducreyi (chancroid) is a small Gram-negative coccobacillus in 'school of fish' chains, not a spiral organism.",
+          "D": "Granuloma inguinale is diagnosed by Donovan bodies (bacteria inside macrophages) on tissue smear, not by free spirochetes."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-36-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_36.json"
+    },
+    {
+      "id": "repropic-36-02",
+      "topicId": "syphilis-and-other-ulcerative-stis",
+      "topicName": "Syphilis and Other Ulcerative STIs",
+      "stem": "A 32-year-old man has had this rash for 1 week, with malaise and generalized lymphadenopathy. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Disseminated gonococcal infection"
+        },
+        {
+          "label": "B",
+          "text": "Erythema multiforme"
+        },
+        {
+          "label": "C",
+          "text": "Hand-foot-and-mouth disease"
+        },
+        {
+          "label": "D",
+          "text": "Rocky Mountain spotted fever"
+        },
+        {
+          "label": "E",
+          "text": "Secondary syphilis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Reddish-brown, scaly macules and papules cover the palms and soles. With malaise and generalized lymphadenopathy, this is secondary syphilis.",
+        "whyCorrect": "Secondary syphilis appears weeks after the chancre heals. It brings small reddish-brown macules and papules on the trunk and extremities, including the palms and soles, with malaise and lymphadenopathy.",
+        "whyWrongByChoice": {
+          "A": "DGI causes a few scattered pustules on the distal extremities with tenosynovitis and arthritis, not a widespread scaly papular rash.",
+          "B": "Erythema multiforme gives target lesions, often after HSV infection, without generalized lymphadenopathy.",
+          "C": "Coxsackievirus causes small oval vesicles with oral ulcers, mostly in children, not scaly reddish-brown papules.",
+          "D": "RMSF can involve the palms and soles, but it follows a tick bite with high fever and headache, and its petechial rash is not scaly."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-36-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_36.json"
+    },
+    {
+      "id": "repropic-36-03",
+      "topicId": "syphilis-and-other-ulcerative-stis",
+      "topicName": "Syphilis and Other Ulcerative STIs",
+      "stem": "A myelin-stained section of the spinal cord is shown, from a man who had untreated syphilis decades before his death. Which deficit would he most likely have had during life?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral cape-like loss of pain and temperature sense"
+        },
+        {
+          "label": "B",
+          "text": "Fasciculations and muscle atrophy"
+        },
+        {
+          "label": "C",
+          "text": "Loss of pain and temperature sense"
+        },
+        {
+          "label": "D",
+          "text": "Loss of proprioception and vibration sense"
+        },
+        {
+          "label": "E",
+          "text": "Spastic weakness with hyperreflexia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The dorsal (posterior) columns are pale, with loss of myelin staining, while the lateral and anterior columns stay dark. This is tabes dorsalis of tertiary syphilis, and it causes loss of proprioception, vibration and fine touch.",
+        "whyCorrect": "Tabes dorsalis is degeneration of the posterior columns (and dorsal roots). It leads to sensory ataxia with a positive Romberg sign, plus loss of vibration and position sense.",
+        "whyWrongByChoice": {
+          "A": "A cape-like loss of pain and temperature sense comes from a central cord (syrinx) lesion of the crossing spinothalamic fibers, not the dorsal columns.",
+          "B": "Lower motor neuron signs come from loss of anterior horn cells, which are preserved here.",
+          "C": "Pain and temperature travel in the anterolateral spinothalamic tracts, which keep their myelin here.",
+          "E": "Upper motor neuron signs need lateral corticospinal tract damage. The lateral columns stain normally."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-36-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_36.json"
+    },
+    {
       "id": "rp37-001",
       "stem": "A 35-year-old woman comes for routine cervical cancer screening. The clinician aims the sampling brush at the part of the cervix where most cervical carcinomas originate. Which of the following best describes this region?",
       "choices": [
@@ -2314,6 +2549,100 @@
       "hy": true
     },
     {
+      "id": "repropic-37-01",
+      "topicId": "cervical-cancer",
+      "topicName": "Cervical Cancer",
+      "stem": "Cells from a cervical cytology (Pap) smear of a 26-year-old woman are shown. What is the most likely cause of these cellular changes?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Human papillomavirus"
+        },
+        {
+          "label": "D",
+          "text": "Molluscum contagiosum virus"
+        },
+        {
+          "label": "E",
+          "text": "Trichomonas vaginalis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The squamous cells have wrinkled, raisin-like (koilocytic) nuclei surrounded by a clear perinuclear halo. Koilocytes are the cytopathic effect of HPV and typify a low-grade squamous intraepithelial lesion (LSIL).",
+        "whyCorrect": "Koilocytes, with raisin-like nuclei and perinuclear halos, are highly characteristic of HPV infection. They are the hallmark of LSIL on Pap smear.",
+        "whyWrongByChoice": {
+          "A": "CMV produces enlarged cells with a single large 'owl's eye' intranuclear inclusion, not wrinkled nuclei with perinuclear clearing.",
+          "B": "HSV produces multinucleated giant cells with molded nuclei and Cowdry A inclusions.",
+          "D": "Molluscum produces large eosinophilic intracytoplasmic inclusions (molluscum bodies) in skin papules, not cervical koilocytes.",
+          "E": "Trichomonas shows pear-shaped flagellated organisms and reactive changes, not raisin-like nuclei with halos."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-37-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_37.json"
+    },
+    {
+      "id": "repropic-37-02",
+      "topicId": "cervical-cancer",
+      "topicName": "Cervical Cancer",
+      "stem": "A cervical biopsy from a 47-year-old woman with postcoital bleeding is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clear cell adenocarcinoma"
+        },
+        {
+          "label": "B",
+          "text": "Endocervical adenocarcinoma"
+        },
+        {
+          "label": "C",
+          "text": "High-grade squamous dysplasia"
+        },
+        {
+          "label": "D",
+          "text": "Invasive squamous cell carcinoma"
+        },
+        {
+          "label": "E",
+          "text": "Small cell neuroendocrine carcinoma"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Irregular nests of atypical squamous cells infiltrate the cervical stroma, and some contain central keratin pearls. This is invasive squamous cell carcinoma, the most common cervical cancer.",
+        "whyCorrect": "Stromal invasion by keratinizing squamous nests separates invasive squamous cell carcinoma from intraepithelial dysplasia. SCC is far more common than cervical adenocarcinoma.",
+        "whyWrongByChoice": {
+          "A": "Clear cell adenocarcinoma has cells with clear cytoplasm and hobnail cells, classically after DES exposure. It shows no keratinization.",
+          "B": "Adenocarcinoma forms malignant glands lined by columnar cells, not keratinizing squamous nests.",
+          "C": "HSIL (CIN 3) is confined above an intact basement membrane. Here the irregular squamous nests infiltrate the stroma.",
+          "E": "Small cell carcinoma consists of sheets of small cells with scant cytoplasm and nuclear molding, without keratin pearls."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-37-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_37.json"
+    },
+    {
       "id": "rp38-001",
       "stem": "A 62-year-old postmenopausal woman reports a year of intense vulvar itching, pain with intercourse, and pain with defecation. Examination shows smooth, white plaques with scattered fissures and ecchymoses; the labia are atrophic and fused, the introitus is narrowed, and the white change continues without interruption around the anus. Which of the following is the most likely diagnosis?",
       "choices": [
@@ -2879,6 +3208,147 @@
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
       "tier": "core"
+    },
+    {
+      "id": "repropic-38-01",
+      "topicId": "vulvar-pathologies",
+      "topicName": "Vulvar Pathologies",
+      "stem": "A 63-year-old woman has had vulvar itching and painful intercourse for several years. A vulvar biopsy is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Differentiated VIN"
+        },
+        {
+          "label": "B",
+          "text": "Extramammary Paget disease"
+        },
+        {
+          "label": "C",
+          "text": "Lichen sclerosus"
+        },
+        {
+          "label": "D",
+          "text": "Lichen simplex chronicus"
+        },
+        {
+          "label": "E",
+          "text": "Psoriasis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The epidermis is thin, with loss of rete ridges. Beneath it is a pale, homogenized (sclerotic) superficial dermis over a band-like lymphocytic infiltrate. This is lichen sclerosus.",
+        "whyCorrect": "Lichen sclerosus is a chronic inflammatory dermatosis of peri- and postmenopausal women. Histologically it shows epidermal thinning, dermal sclerosis and a lymphocytic band, and it raises the risk of vulvar SCC.",
+        "whyWrongByChoice": {
+          "A": "Differentiated VIN shows atypia of the basal layers with a thickened, keratinized epithelium, not epidermal thinning over a pale dermis.",
+          "B": "Paget disease shows large pale mucin-containing cells scattered within the epidermis.",
+          "D": "Lichen simplex chronicus shows a thickened epidermis (acanthosis) with hyperkeratosis, the opposite of the thinning seen here.",
+          "E": "Psoriasis shows regular acanthosis with elongated rete ridges and parakeratosis, not an atrophic epidermis."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-38-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_38.json"
+    },
+    {
+      "id": "repropic-38-02",
+      "topicId": "vulvar-pathologies",
+      "topicName": "Vulvar Pathologies",
+      "stem": "A 71-year-old woman has a red, pruritic vulvar plaque that has not improved with topical steroids. A biopsy is shown. The lesional cells are most likely to stain positive for which marker?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CD45"
+        },
+        {
+          "label": "B",
+          "text": "Chromogranin A"
+        },
+        {
+          "label": "C",
+          "text": "Cytokeratin 7"
+        },
+        {
+          "label": "D",
+          "text": "Desmin"
+        },
+        {
+          "label": "E",
+          "text": "HMB-45"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Large cells with abundant pale cytoplasm sit singly and in clusters within the epidermis. These are Paget cells of extramammary Paget disease, an intraepithelial adenocarcinoma, and they are typically CK7-positive.",
+        "whyCorrect": "The lecture states that Paget cells in primary vulvar Paget disease are mucin-secreting adenocarcinoma cells that are typically positive for CK7.",
+        "whyWrongByChoice": {
+          "A": "CD45 marks leukocytes (lymphoma), not intraepidermal adenocarcinoma cells.",
+          "B": "Chromogranin A marks neuroendocrine cells, not mucin-secreting glandular cells.",
+          "D": "Desmin marks muscle differentiation.",
+          "E": "HMB-45 marks melanocytic cells. It is the key stain to rule out pagetoid melanoma in situ, and it is negative in Paget disease."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-38-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_38.json"
+    },
+    {
+      "id": "repropic-38-03",
+      "topicId": "vulvar-pathologies",
+      "topicName": "Vulvar Pathologies",
+      "stem": "A 26-year-old woman has 3 days of worsening vulvar pain and swelling that makes sitting and walking painful. The examination is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bartholin gland abscess"
+        },
+        {
+          "label": "B",
+          "text": "Gartner duct cyst"
+        },
+        {
+          "label": "C",
+          "text": "Infected epidermal inclusion cyst"
+        },
+        {
+          "label": "D",
+          "text": "Skene gland abscess"
+        },
+        {
+          "label": "E",
+          "text": "Urethral diverticulum"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A tense, red, tender swelling bulges at the posterolateral vaginal introitus (the 4 or 8 o'clock position). This is a Bartholin gland abscess.",
+        "whyCorrect": "The Bartholin glands sit at the 4 and 8 o'clock positions of the introitus. Duct obstruction makes a cyst, which can become an acutely painful abscess, treated by incision and drainage or marsupialization.",
+        "whyWrongByChoice": {
+          "B": "A Gartner duct cyst arises from mesonephric remnants on the lateral vaginal wall, higher in the vagina, and is usually painless.",
+          "C": "Epidermal inclusion cysts are small, firm, superficial nodules, often at old episiotomy sites, not a large tense swelling at the posterolateral introitus.",
+          "D": "Skene glands are periurethral, so their abscesses lie beside the urethral meatus, not at the posterior introitus.",
+          "E": "A urethral diverticulum is an anterior vaginal wall mass beneath the urethra, with dribbling and dysuria."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-38-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_38.json"
     }
   ]
 }

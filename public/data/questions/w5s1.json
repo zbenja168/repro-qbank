@@ -578,6 +578,100 @@
       "hy": true
     },
     {
+      "id": "repropic-50-01",
+      "topicId": "uncomplicated-labor-delivery-and-postpartum-care",
+      "topicName": "Uncomplicated Labor, Delivery, and Postpartum Care",
+      "stem": "A fetal heart rate tracing (top) and uterine contraction tracing (bottom) during labor are shown. What is the most likely cause of the highlighted decelerations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fetal anemia"
+        },
+        {
+          "label": "B",
+          "text": "Fetal head compression"
+        },
+        {
+          "label": "C",
+          "text": "Fetal sleep cycle"
+        },
+        {
+          "label": "D",
+          "text": "Umbilical cord compression"
+        },
+        {
+          "label": "E",
+          "text": "Uteroplacental insufficiency"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The fetal heart rate drops abruptly and sharply, then recovers quickly, with timing that is not fixed to the contractions. These are variable decelerations, caused by umbilical cord compression.",
+        "whyCorrect": "The lecture defines variable decelerations as abrupt decreases in fetal heart rate that can occur at any time and are unrelated to contractions. They are caused by cord compression.",
+        "whyWrongByChoice": {
+          "A": "Fetal anemia produces a smooth, sine-wave sinusoidal pattern, not abrupt intermittent drops.",
+          "B": "Head compression causes early decelerations: gradual, shallow dips that mirror each contraction.",
+          "C": "A sleep cycle reduces variability for a time but does not cause abrupt drops in heart rate.",
+          "E": "Uteroplacental insufficiency causes late decelerations: gradual dips that begin at or after the contraction peak."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-50-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_50.json"
+    },
+    {
+      "id": "repropic-50-03",
+      "topicId": "uncomplicated-labor-delivery-and-postpartum-care",
+      "topicName": "Uncomplicated Labor, Delivery, and Postpartum Care",
+      "stem": "A fetal heart rate tracing (top) and uterine contraction tracing (bottom) during labor are shown. Which underlying fetal condition does this pattern most strongly suggest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fetal anemia"
+        },
+        {
+          "label": "B",
+          "text": "Fetal head compression"
+        },
+        {
+          "label": "C",
+          "text": "Fetal sleep cycle"
+        },
+        {
+          "label": "D",
+          "text": "Umbilical cord compression"
+        },
+        {
+          "label": "E",
+          "text": "Uteroplacental insufficiency"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The baseline swings in a smooth, regular, sine-wave pattern, with no normal variability. This sinusoidal pattern signals severe fetal anemia, as from ruptured vasa previa, Rh alloimmunization or parvovirus B19.",
+        "whyCorrect": "The lecture links a sinusoidal tracing to fetal anemia from fetal blood loss (vasa previa rupture, previa bleed) or red-cell destruction (Rh isoimmunization, parvovirus).",
+        "whyWrongByChoice": {
+          "B": "Head compression produces early decelerations that mirror contractions, not a continuous wave.",
+          "C": "A sleep cycle temporarily reduces variability but does not create a regular, smooth sine-wave pattern.",
+          "D": "Cord compression produces abrupt variable decelerations.",
+          "E": "Uteroplacental insufficiency produces late decelerations after each contraction peak."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-50-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_50.json"
+    },
+    {
       "id": "rp51-001",
       "stem": "A 38-year-old woman with a twin gestation is in active labor at 37 weeks. Shortly after an amniotomy she abruptly becomes short of breath and confused. Blood pressure is 70/40 mm Hg and oxygen saturation is 82% on room air. Within minutes she has oozing from her intravenous sites and brisk vaginal bleeding, and laboratory studies show prolonged clotting times with low fibrinogen. Which of the following is the most likely diagnosis?",
       "choices": [

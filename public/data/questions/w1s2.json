@@ -1717,6 +1717,53 @@
       "hy": true
     },
     {
+      "id": "repropic-07-02",
+      "topicId": "congenital-disorders-of-the-reproductive-systems",
+      "topicName": "Congenital Disorders of the Reproductive Systems",
+      "stem": "A 28-year-old man has painless scrotal swelling. A transverse ultrasound of the scrotum is shown. The abnormal collection lies within which structure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Epididymis"
+        },
+        {
+          "label": "B",
+          "text": "Pampiniform venous plexus"
+        },
+        {
+          "label": "C",
+          "text": "Rete testis"
+        },
+        {
+          "label": "D",
+          "text": "Tunica albuginea"
+        },
+        {
+          "label": "E",
+          "text": "Tunica vaginalis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The ultrasound shows a normal-appearing testis surrounded by anechoic (black) fluid: a hydrocele. A hydrocele is fluid within the tunica vaginalis, the serous sac around the testis. Congenital (communicating) forms come from a patent processus vaginalis; noncommunicating forms trap fluid after it has closed.",
+        "whyCorrect": "The fluid encircles the testis inside its serous covering, the tunica vaginalis, which defines a hydrocele.",
+        "whyWrongByChoice": {
+          "A": "An epididymal cyst (spermatocele) sits above the testis; here fluid encircles the testis itself.",
+          "B": "A varicocele is a dilated pampiniform plexus, seen as serpiginous veins rather than fluid around the testis.",
+          "C": "Rete testis dilation is an intratesticular finding; the testis here is homogeneous.",
+          "D": "The tunica albuginea is the dense capsule of the testis itself; the fluid lies outside it."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-07-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_07.json"
+    },
+    {
       "id": "rp08-001",
       "stem": "A 25-year-old woman who never received routine childhood vaccinations develops fever, headache, lymphadenopathy, and a diffuse erythematous rash; serologic testing confirms rubella. Several weeks later she is found to be pregnant, with the infection estimated to have occurred very early in gestation. The fetus is at greatest risk for which of the following patterns of congenital anomalies?",
       "choices": [
@@ -2288,6 +2335,100 @@
       "topicName": "Errors in Morphogenesis",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "repropic-08-01",
+      "topicId": "errors-in-morphogenesis",
+      "topicName": "Errors in Morphogenesis",
+      "stem": "The infant shown was born to a mother who took a medication during the first trimester. Which drug is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Isotretinoin"
+        },
+        {
+          "label": "B",
+          "text": "Phenytoin"
+        },
+        {
+          "label": "C",
+          "text": "Thalidomide"
+        },
+        {
+          "label": "D",
+          "text": "Valproic acid"
+        },
+        {
+          "label": "E",
+          "text": "Warfarin"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The infant has severe limb reduction, with hands and feet arising close to the trunk (phocomelia). Thalidomide, used in the 1950s as a sedative and anti-nausea drug, is the classic teratogen that causes limb reduction when taken during organogenesis (weeks 3-8).",
+        "whyCorrect": "Phocomelia is the signature defect of thalidomide exposure during the embryonic period.",
+        "whyWrongByChoice": {
+          "A": "Isotretinoin causes craniofacial, cardiac and CNS defects, not phocomelia.",
+          "B": "Phenytoin causes fetal hydantoin syndrome: nail and digit hypoplasia with facial changes.",
+          "D": "Valproic acid is classically linked to neural tube defects.",
+          "E": "Warfarin causes nasal hypoplasia and stippled epiphyses."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-08-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_08.json"
+    },
+    {
+      "id": "repropic-08-02",
+      "topicId": "errors-in-morphogenesis",
+      "topicName": "Errors in Morphogenesis",
+      "stem": "A newborn has the finding shown. It is best classified as which type of error in morphogenesis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Deformation"
+        },
+        {
+          "label": "B",
+          "text": "Disruption"
+        },
+        {
+          "label": "C",
+          "text": "Dysplasia"
+        },
+        {
+          "label": "D",
+          "text": "Malformation"
+        },
+        {
+          "label": "E",
+          "text": "Sequence"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The image shows bilateral clubfoot (talipes equinovarus): feet turned inward and downward. The lecture gives clubfoot as a classic deformation, an abnormal shape of a normally formed part caused by persistent pressure against the uterine wall.",
+        "whyCorrect": "External mechanical constraint on a normally formed limb is the definition of a deformation.",
+        "whyWrongByChoice": {
+          "B": "A disruption is breakdown of previously normal tissue (eg, amniotic bands), not molding by pressure.",
+          "C": "Dysplasia is abnormal organization of cells within a tissue.",
+          "D": "A malformation is an intrinsic error in forming the structure, not external compression.",
+          "E": "A sequence is a cascade from one primary defect; the foot itself here is a deformation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repropic-08-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/repro-qbank/brick_08.json"
     }
   ]
 }
