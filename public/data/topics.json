@@ -11,8 +11,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "anatomy-and-histology-of-the-male-reproductive-system",
@@ -21,8 +21,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "structure-and-function-of-the-breast",
@@ -31,8 +31,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "structure-and-function-of-the-testis",
@@ -41,8 +41,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -60,8 +60,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 10
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "sex-determination-and-reproductive-systems-development",
@@ -70,8 +70,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "congenital-disorders-of-the-reproductive-systems",
@@ -80,8 +80,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 5
         },
         {
           "id": "errors-in-morphogenesis",
@@ -90,8 +90,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 8
         }
       ],
       "week": 1,
@@ -109,8 +109,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "estrogen-and-progesterone",
@@ -119,8 +119,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "androgens",
@@ -129,8 +129,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "ovulation-and-the-menstrual-cycle",
@@ -139,8 +139,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "amenorrhea-and-dysmenorrhea",
@@ -149,8 +149,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "puberty-and-hormonal-regulation",
@@ -159,8 +159,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -178,8 +178,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "family-planning-preconception-care-and-infertility",
@@ -188,8 +188,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "sexual-health-and-complications",
@@ -198,8 +198,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "menopause-and-andropause",
@@ -208,8 +208,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "disorders-of-sex-hormones",
@@ -218,8 +218,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 7
         }
       ],
       "week": 2,
@@ -237,8 +237,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "uterine-tumors",
@@ -247,8 +247,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "ovarian-cysts",
@@ -257,8 +257,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "ovarian-tumors-part-1-of-2",
@@ -267,8 +267,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "ovarian-tumors-part-2-of-2",
@@ -277,8 +277,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 9,
+          "hyCoreCount": 9
         }
       ],
       "week": 2,
@@ -296,8 +296,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "benign-testicular-disorders",
@@ -306,8 +306,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "testicular-tumors",
@@ -316,8 +316,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "benign-prostate-disorders",
@@ -326,8 +326,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "prostate-cancer",
@@ -336,8 +336,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -355,8 +355,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "urethritis-cervicitis-and-pelvic-inflammatory-disease",
@@ -365,8 +365,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "orchitis-and-epididymitis",
@@ -375,8 +375,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 10,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "neisseria-gonorrhoeae-and-chlamydia-trachomatis",
@@ -385,8 +385,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -404,8 +404,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "herpes-simplex-and-genital-warts",
@@ -414,8 +414,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "syphilis-and-other-ulcerative-stis",
@@ -424,8 +424,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 9,
+          "hyCoreCount": 8
         },
         {
           "id": "cervical-cancer",
@@ -434,8 +434,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "vulvar-pathologies",
@@ -444,8 +444,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -463,8 +463,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 12
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "uncomplicated-pregnancy",
@@ -473,8 +473,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "pregnancy-complications",
@@ -483,8 +483,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "abortion-care-safety-management-and-outcomes",
@@ -493,8 +493,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 4,
+          "hyCoreCount": 3
         }
       ],
       "week": 4,
@@ -512,8 +512,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "gestational-diabetes",
@@ -522,8 +522,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "hypertension-in-pregnancy",
@@ -532,8 +532,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "gestational-trophoblastic-diseases",
@@ -542,8 +542,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 7
         }
       ],
       "week": 4,
@@ -561,8 +561,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 4
         },
         {
           "id": "gender-based-violence-trauma-informed-care-ethical-principles",
@@ -571,8 +571,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "sexual-and-reproductive-health-and-rights",
@@ -581,8 +581,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 4,
@@ -600,8 +600,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 13
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "complications-of-labor-delivery-and-postpartum",
@@ -610,8 +610,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "birth-outcomes-maternal-and-infant-health",
@@ -620,8 +620,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 3,
+          "hyCoreCount": 3
         }
       ],
       "week": 5,
@@ -639,8 +639,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 9,
+          "hyCoreCount": 8
         },
         {
           "id": "fetal-and-postnatal-circulation",
@@ -649,8 +649,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 5,
@@ -668,8 +668,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "postnatal-care-part-2-of-2",
@@ -678,8 +678,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "neonatal-assessment-and-pediatric-milestones",
@@ -688,8 +688,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 5,
@@ -707,8 +707,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 15
+          "hyCount": 9,
+          "hyCoreCount": 9
         },
         {
           "id": "breast-cancer-classification-and-pathogenesis",
@@ -717,8 +717,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 6
         },
         {
           "id": "breast-cancer-presentation-and-management",
@@ -727,8 +727,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 7
         }
       ],
       "week": 6,
@@ -746,8 +746,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 6,

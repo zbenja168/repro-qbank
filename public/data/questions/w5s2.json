@@ -289,8 +289,7 @@
       ],
       "topicId": "torch-infections",
       "topicName": "TORCH Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp53-007",
@@ -338,8 +337,7 @@
       ],
       "topicId": "torch-infections",
       "topicName": "TORCH Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp53-008",
@@ -386,8 +384,7 @@
       ],
       "topicId": "torch-infections",
       "topicName": "TORCH Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp53-009",
@@ -435,8 +432,7 @@
       ],
       "topicId": "torch-infections",
       "topicName": "TORCH Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp53-010",
@@ -909,8 +905,7 @@
       ],
       "topicId": "fetal-and-postnatal-circulation",
       "topicName": "Fetal and Postnatal Circulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp54-005",
@@ -1099,8 +1094,7 @@
       ],
       "topicId": "fetal-and-postnatal-circulation",
       "topicName": "Fetal and Postnatal Circulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp54-009",
@@ -1241,8 +1235,7 @@
       ],
       "topicId": "fetal-and-postnatal-circulation",
       "topicName": "Fetal and Postnatal Circulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp54-012",

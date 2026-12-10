@@ -47,8 +47,7 @@
       ],
       "topicId": "fertilization",
       "topicName": "Fertilization",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp09-002",
@@ -143,8 +142,7 @@
       ],
       "topicId": "fertilization",
       "topicName": "Fertilization",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp09-004",
@@ -191,8 +189,7 @@
       ],
       "topicId": "fertilization",
       "topicName": "Fertilization",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp09-005",
@@ -572,8 +569,7 @@
       ],
       "topicId": "fertilization",
       "topicName": "Fertilization",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp10-001",
@@ -906,8 +902,7 @@
       ],
       "topicId": "estrogen-and-progesterone",
       "topicName": "Estrogen and Progesterone",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp10-008",
@@ -1002,8 +997,7 @@
       ],
       "topicId": "estrogen-and-progesterone",
       "topicName": "Estrogen and Progesterone",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp10-010",
@@ -1097,8 +1091,7 @@
       ],
       "topicId": "estrogen-and-progesterone",
       "topicName": "Estrogen and Progesterone",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp10-012",
@@ -1145,8 +1138,7 @@
       ],
       "topicId": "estrogen-and-progesterone",
       "topicName": "Estrogen and Progesterone",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp11-001",
@@ -1289,8 +1281,7 @@
       ],
       "topicId": "androgens",
       "topicName": "Androgens",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp11-004",
@@ -1431,8 +1422,7 @@
       ],
       "topicId": "androgens",
       "topicName": "Androgens",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp11-007",
@@ -1479,8 +1469,7 @@
       ],
       "topicId": "androgens",
       "topicName": "Androgens",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp11-008",
@@ -1669,8 +1658,7 @@
       ],
       "topicId": "androgens",
       "topicName": "Androgens",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp11-012",
@@ -1862,8 +1850,7 @@
       ],
       "topicId": "ovulation-and-the-menstrual-cycle",
       "topicName": "Ovulation and the Menstrual Cycle",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp12-004",
@@ -1910,8 +1897,7 @@
       ],
       "topicId": "ovulation-and-the-menstrual-cycle",
       "topicName": "Ovulation and the Menstrual Cycle",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp12-005",
@@ -2006,8 +1992,7 @@
       ],
       "topicId": "ovulation-and-the-menstrual-cycle",
       "topicName": "Ovulation and the Menstrual Cycle",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp12-007",
@@ -2148,8 +2133,7 @@
       ],
       "topicId": "ovulation-and-the-menstrual-cycle",
       "topicName": "Ovulation and the Menstrual Cycle",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp12-010",
@@ -2531,8 +2515,7 @@
       ],
       "topicId": "amenorrhea-and-dysmenorrhea",
       "topicName": "Amenorrhea and Dysmenorrhea",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp13-006",
@@ -2627,8 +2610,7 @@
       ],
       "topicId": "amenorrhea-and-dysmenorrhea",
       "topicName": "Amenorrhea and Dysmenorrhea",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp13-008",
@@ -2675,8 +2657,7 @@
       ],
       "topicId": "amenorrhea-and-dysmenorrhea",
       "topicName": "Amenorrhea and Dysmenorrhea",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp13-009",
@@ -2818,8 +2799,7 @@
       ],
       "topicId": "amenorrhea-and-dysmenorrhea",
       "topicName": "Amenorrhea and Dysmenorrhea",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp13-012",
@@ -3008,8 +2988,7 @@
       ],
       "topicId": "puberty-and-hormonal-regulation",
       "topicName": "Puberty and Hormonal Regulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp14-004",
@@ -3152,8 +3131,7 @@
       ],
       "topicId": "puberty-and-hormonal-regulation",
       "topicName": "Puberty and Hormonal Regulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp14-007",
@@ -3343,8 +3321,7 @@
       ],
       "topicId": "puberty-and-hormonal-regulation",
       "topicName": "Puberty and Hormonal Regulation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp14-011",

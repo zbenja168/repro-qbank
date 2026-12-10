@@ -94,8 +94,7 @@
       ],
       "topicId": "breast-cancer-screening-early-detection-to-diagnosis",
       "topicName": "Breast Cancer Screening: Early Detection to Diagnosis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp61-003",
@@ -236,8 +235,7 @@
       ],
       "topicId": "breast-cancer-screening-early-detection-to-diagnosis",
       "topicName": "Breast Cancer Screening: Early Detection to Diagnosis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp61-006",
@@ -470,8 +468,7 @@
       ],
       "topicId": "breast-cancer-screening-early-detection-to-diagnosis",
       "topicName": "Breast Cancer Screening: Early Detection to Diagnosis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp61-011",
@@ -565,8 +562,7 @@
       ],
       "topicId": "breast-cancer-screening-early-detection-to-diagnosis",
       "topicName": "Breast Cancer Screening: Early Detection to Diagnosis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

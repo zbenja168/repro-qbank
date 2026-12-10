@@ -96,8 +96,7 @@
       ],
       "topicId": "reproductive-hiv",
       "topicName": "Reproductive: HIV",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp34-003",
@@ -193,8 +192,7 @@
       ],
       "topicId": "reproductive-hiv",
       "topicName": "Reproductive: HIV",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp34-005",
@@ -483,8 +481,7 @@
       ],
       "topicId": "reproductive-hiv",
       "topicName": "Reproductive: HIV",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp34-011",
@@ -531,8 +528,7 @@
       ],
       "topicId": "reproductive-hiv",
       "topicName": "Reproductive: HIV",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp34-012",
@@ -965,8 +961,7 @@
       ],
       "topicId": "herpes-simplex-and-genital-warts",
       "topicName": "Herpes Simplex and Genital Warts",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp35-009",
@@ -1110,8 +1105,7 @@
       ],
       "topicId": "herpes-simplex-and-genital-warts",
       "topicName": "Herpes Simplex and Genital Warts",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp35-012",
@@ -1159,8 +1153,7 @@
       ],
       "topicId": "herpes-simplex-and-genital-warts",
       "topicName": "Herpes Simplex and Genital Warts",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "repropic-35-01",
@@ -1302,8 +1295,7 @@
       ],
       "topicId": "syphilis-and-other-ulcerative-stis",
       "topicName": "Syphilis and Other Ulcerative STIs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp36-002",
@@ -1591,8 +1583,7 @@
       ],
       "topicId": "syphilis-and-other-ulcerative-stis",
       "topicName": "Syphilis and Other Ulcerative STIs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp36-008",
@@ -1688,8 +1679,7 @@
       ],
       "topicId": "syphilis-and-other-ulcerative-stis",
       "topicName": "Syphilis and Other Ulcerative STIs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp36-010",
@@ -1784,8 +1774,7 @@
       ],
       "topicId": "syphilis-and-other-ulcerative-stis",
       "topicName": "Syphilis and Other Ulcerative STIs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp36-012",
@@ -1832,8 +1821,7 @@
       ],
       "topicId": "syphilis-and-other-ulcerative-stis",
       "topicName": "Syphilis and Other Ulcerative STIs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "repropic-36-01",
@@ -2164,8 +2152,7 @@
       ],
       "topicId": "cervical-cancer",
       "topicName": "Cervical Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp37-005",
@@ -2354,8 +2341,7 @@
       ],
       "topicId": "cervical-cancer",
       "topicName": "Cervical Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp37-009",
@@ -2449,8 +2435,7 @@
       ],
       "topicId": "cervical-cancer",
       "topicName": "Cervical Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp37-011",
@@ -2497,8 +2482,7 @@
       ],
       "topicId": "cervical-cancer",
       "topicName": "Cervical Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp37-012",
@@ -2733,8 +2717,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-003",
@@ -2780,8 +2763,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-004",
@@ -2874,8 +2856,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-006",
@@ -3064,8 +3045,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-010",
@@ -3112,8 +3092,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-011",
@@ -3160,8 +3139,7 @@
       ],
       "topicId": "vulvar-pathologies",
       "topicName": "Vulvar Pathologies",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "rp38-012",
